@@ -2,19 +2,21 @@
 
 [中文](getting-started.md) · [English](getting-started.en-US.md)
 
-欢迎使用 **ScholarKit**——面向 AI 辅助学术论文写作的开源指令库。
+欢迎使用 **ScholarKit**。它现在是一套科研 Agent Skills，同时保留原来的论文写作指令。
 
 ## ScholarKit 能做什么
 
-ScholarKit 提供按论文写作阶段整理的 AI 指令（Prompt）。你复制指令、填入自己的研究信息，再交给 AI 使用，从而更清楚地表达目标、步骤与输出要求。
+在 Cursor、Claude Code 或 Codex 中，根入口 `scholarkit` 会按任务调用 `skills/` 里的单个流程，例如选题、检索、阅读、设计、分析、写作和审查。指令仍然可以单独复制使用。
+
+Skill 不会在缺少文献或数据时补造结果。安装位置和验证方式见 [架构说明](architecture.md)。
 
 它**不能**：自动完成论文、保证发表、替代你的研究判断。
 
 ## 如何找到指令
 
-1. 打开仓库根目录 [README.md](../README.md)。  
-2. 在 **Explore Prompts** 中按阶段浏览。  
-3. 选择需要的指令，打开 `zh-CN.md`（中文）或 `en-US.md`（英文）。
+1. 打开 [中文 README](../README.zh-CN.md) 的指令库一节，或直接打开 [指令总目录](../prompts/CATALOG.md)。  
+2. 原有手册仍在 `prompts/` 的阶段目录中，文件名是 `zh-CN.md` 或 `en-US.md`。  
+3. 新接入的 64 条和 41 条在 `prompts/library/`。
 
 目录结构概览：
 
@@ -88,4 +90,4 @@ A：可在 Issue 中提出需求，或按 [CONTRIBUTING.md](../CONTRIBUTING.md) 
 
 - 阅读 [Prompt Guidelines](prompt-guidelines.md)  
 - 阅读 [Academic Integrity](academic-integrity.md)  
-- 返回 [README](../README.md) 开始选用指令  
+- 返回 [中文 README](../README.zh-CN.md) 查看 Skill 与指令。  

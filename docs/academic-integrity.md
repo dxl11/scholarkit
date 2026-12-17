@@ -37,6 +37,10 @@ ScholarKit 鼓励负责任地使用 AI。以下边界适用于本仓库全部指
 3. 方法与问题是否匹配  
 4. 是否符合模板、伦理与 AI 政策  
 
+## 文本质量与检测器
+
+学术文本质量相关 Skill 和指令只处理具体性、论证、作者表达和可核验性。不得要求模型预测或压低检测分数，不得故意制造语病、错字或不自然的随机替换。检测器输出不能当作作者身份或学术不端的结论。
+
 ## 对贡献者的额外要求
 
 不得提交鼓励伪造文献、伪造数据、规避查重作假或学术不端的指令。详见 [CONTRIBUTING.md](../CONTRIBUTING.md)。
@@ -74,6 +78,10 @@ ScholarKit supports responsible AI use. These boundaries apply to using and cont
 ### Human review
 
 After using any ScholarKit prompt, verify sources, evidence bounds, methods–question fit, and policy compliance.
+
+### Text quality and detectors
+
+Text-quality skills improve specificity, argument, and traceable author voice. Do not ask for detector scores, evasion, inserted errors, or random synonym swaps. A detector score is not evidence of authorship or misconduct.
 
 ### For contributors
 

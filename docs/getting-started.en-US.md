@@ -2,19 +2,21 @@
 
 [中文](getting-started.md) · [English](getting-started.en-US.md)
 
-Welcome to **ScholarKit**—an open-source prompt library for AI-assisted academic writing.
+Welcome to **ScholarKit**, a research-skill toolkit that still includes the original writing prompts.
 
 ## What ScholarKit does
 
-ScholarKit provides stage-organized AI prompts for thesis and research-paper work. You copy a prompt, fill in your research details, and send it to an AI model with clearer goals, steps, and output requirements.
+The `scholarkit` router selects one or more skills under `skills/` for topic selection, search, reading, design, analysis, writing, and review. Prompts can still be copied on their own.
+
+Skills stop when literature or data is missing. See [Architecture](architecture.md).
 
 It does **not** auto-write your thesis, guarantee publication, or replace your scholarly judgment.
 
 ## Find a prompt
 
-1. Open the root [README.en-US.md](../README.en-US.md).  
-2. Browse **Explore Prompts** by writing stage.  
-3. Open `zh-CN.md` or `en-US.md` for the prompt you need.
+1. Open the [prompt library section](../README.md#prompt-library) or [prompts/CATALOG.md](../prompts/CATALOG.md).  
+2. Original handbooks remain under the numbered `prompts/` folders as `zh-CN.md` and `en-US.md`.  
+3. The imported 64 and 41 prompts are in `prompts/library/`.
 
 Directory overview:
 
@@ -88,4 +90,4 @@ Open an Issue or contribute via [CONTRIBUTING.en-US.md](../CONTRIBUTING.en-US.md
 
 - [Prompt Guidelines](prompt-guidelines.en-US.md)  
 - [Academic Integrity](academic-integrity.md)  
-- Back to [README](../README.en-US.md)  
+- Back to [README](../README.md)  

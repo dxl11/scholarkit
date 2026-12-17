@@ -2,7 +2,7 @@
 
 [中文](CONTRIBUTING.md) · [English](CONTRIBUTING.en-US.md)
 
-Thank you for contributing to **ScholarKit**. This repository accepts Markdown AI prompts for academic writing, plus related documentation.
+Thank you for contributing to **ScholarKit**. This repository accepts research skills, reusable prompts, and documentation. Add a skill under `skills/<name>/SKILL.md`, then run `python scripts/sync_agent_skills.py` and `python scripts/validate_skills.py`. Do not copy third-party skill text unless its license and attribution are confirmed.
 
 ## What you can contribute
 

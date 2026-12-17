@@ -7,7 +7,7 @@
 | 项目 | 建议值 |
 | --- | --- |
 | Repository name | `scholarkit` |
-| Description | `An open-source AI prompt library for academic writing and research.` |
+| Description | `Academic research and writing agent skills, workflows, and prompts.` |
 | Website | （可选）留空或指向文档 |
 | Topics | `ai-prompts`, `academic-writing`, `academic-research`, `thesis-writing`, `research-prompts`, `prompt-library`, `scholarly-writing`, `education` |
 | Social preview image | 上传 `assets/social-preview.png`（Settings → General → Social preview） |

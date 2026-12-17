@@ -2,7 +2,7 @@
 
 [中文](CONTRIBUTING.md) · [English](CONTRIBUTING.en-US.md)
 
-感谢你为 **ScholarKit** 做贡献。本仓库只收录与论文写作相关的 Markdown AI 指令及配套文档。
+感谢你为 **ScholarKit** 做贡献。本仓库收录科研 Skill、可复用指令和配套文档。新增 Skill 时修改 `skills/<name>/SKILL.md`，然后运行 `python scripts/sync_agent_skills.py` 与 `python scripts/validate_skills.py`。不要把未授权的第三方 Skill 原文复制进来。
 
 ## 可以贡献什么
 

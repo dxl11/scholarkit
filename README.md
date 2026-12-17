@@ -4,197 +4,266 @@
 
 <h1 align="center">ScholarKit</h1>
 
-<p align="center"><strong>Write Better Research.</strong></p>
+<p align="center"><strong>An open-source academic research and writing agent-skills toolkit.</strong></p>
 
-<p align="center">A Curated AI Prompt Library for Academic Writing.<br/>
-一个专注于 AI 论文写作的开源指令库。</p>
-
-<p align="center">
-  <a href="#explore-prompts">Explore Prompts</a> ·
-  <a href="docs/getting-started.md">Getting Started</a> ·
-  <a href="docs/prompt-guidelines.md">Documentation</a> ·
-  <a href="CONTRIBUTING.md">Contributing</a>
-</p>
+<p align="center">Modular research skills, workflows, and reusable prompts for the path from topic selection and literature work to design, analysis, writing, editing, and review.</p>
 
 <p align="center">
-  <a href="README.md">中文</a> ·
-  <a href="README.en-US.md">English</a>
-  &nbsp;|&nbsp;
-  <img alt="prompts" src="https://img.shields.io/badge/prompts-10%20sets-19324D?style=flat-square" />
-  <img alt="bilingual" src="https://img.shields.io/badge/lang-zh--CN%20%7C%20en--US-456B91?style=flat-square" />
-  <img alt="license" src="https://img.shields.io/badge/license-TBD-7896B5?style=flat-square" />
+  <a href="#installation">Installation</a> ·
+  <a href="#skill-catalog">Skill catalog</a> ·
+  <a href="#usage-examples">Examples</a> ·
+  <a href="README.zh-CN.md">中文</a> ·
+  <a href="LICENSING.md">License status</a>
 </p>
 
----
+The maintainer has not added a root `LICENSE`. See [LICENSING.md](LICENSING.md) before reusing this repository.
 
-## ScholarKit 是什么？
+## Contents
 
-ScholarKit 是一个面向 AI 辅助学术论文写作的开源指令库。它系统整理、分类并维护可用于论文不同阶段的高质量 AI Prompts，帮助学生、研究者与学术工作者更规范、更高效地向 AI 表达复杂学术任务。
+1. [Overview](#overview)
+2. [Why ScholarKit](#why-scholarkit)
+3. [Features](#features)
+4. [Research capability map](#research-capability-map)
+5. [Skill catalog](#skill-catalog)
+6. [Architecture](#architecture)
+7. [Installation](#installation)
+8. [Supported agents](#supported-agents)
+9. [Getting started](#getting-started)
+10. [Usage examples](#usage-examples)
+11. [Research workflows](#research-workflows)
+12. [Prompt library](#prompt-library)
+13. [Academic text quality](#academic-text-quality)
+14. [References and sources](#references-and-sources)
+15. [External dependencies](#external-dependencies)
+16. [Licensing](#licensing)
+17. [Academic integrity](#academic-integrity)
+18. [Privacy and data handling](#privacy-and-data-handling)
+19. [Contributing](#contributing)
+20. [Roadmap](#roadmap)
+21. [Changelog](#changelog)
+22. [Acknowledgements](#acknowledgements)
 
-它不是软件，不是自动写论文平台，也不是综合 AI 工具集。
+## Overview
 
-**核心交付物：** 高质量、结构化、可复用、可直接复制使用的 AI 论文写作指令。
+ScholarKit routes a research task to a small set of skills. Each skill states its inputs, steps, output, and checks. Prompts remain reusable templates. References record method and citation boundaries. Scripts check local files.
 
-### 为什么需要它？
-
-普通 AI 对话往往难以稳定完成复杂的论文任务：目标不清、步骤含糊、输出结构松散，还容易诱发编造文献或夸大结论。优秀的学术指令能帮助你明确任务目标、研究背景、执行步骤、输出结构与质量要求。ScholarKit 把这些指令按写作阶段组织起来，降低使用门槛——同时强调：**AI 是辅助工具，不能替代研究者本人的判断与责任。**
-
-### 适合谁？
-
-本科生、硕士研究生、博士研究生、高校教师与有论文写作需求的研究者。
-
----
-
-## Explore Prompts
-
-以下分类均对应仓库中**已存在**的指令。点击链接即可打开中文或英文版本。
-
-### 01 — Topic Selection｜论文选题
-
-帮助厘清研究问题、评估选题可行性，避免过早锁定无法完成的题目。
-
-| 指令 | 中文 | English |
-| --- | --- | --- |
-| 大学生论文选题 AI 指令 | [zh-CN](prompts/01-topic-selection/undergraduate-thesis-topic-selection/zh-CN.md) | [en-US](prompts/01-topic-selection/undergraduate-thesis-topic-selection/en-US.md) |
-| AI 评估论文选题可行性 | [zh-CN](prompts/01-topic-selection/topic-feasibility-evaluation/zh-CN.md) | [en-US](prompts/01-topic-selection/topic-feasibility-evaluation/en-US.md) |
-
-### 02 — Research Proposal｜研究计划与开题报告
-
-从选题论证、文献基础到方案设计与正文撰写，形成可执行的开题材料。
-
-| 指令 | 中文 | English |
-| --- | --- | --- |
-| AI 写开题报告完整指令手册 | [zh-CN](prompts/02-research-proposal/research-proposal-complete-handbook/zh-CN.md) | [en-US](prompts/02-research-proposal/research-proposal-complete-handbook/en-US.md) |
-
-### 03 — Literature Search & Reading｜文献检索与阅读
-
-将论文题目转化为可执行的中英文检索词与检索策略。
-
-| 指令 | 中文 | English |
-| --- | --- | --- |
-| 一条指令生成中英文检索词 | [zh-CN](prompts/03-literature-search-reading/literature-search-keywords-zh-en/zh-CN.md) | [en-US](prompts/03-literature-search-reading/literature-search-keywords-zh-en/en-US.md) |
-
-### 04 — Literature Review｜文献综述
-
-批判性综合文献，并将问题推进为可检验的假设或分析框架。
-
-| 指令 | 中文 | English |
-| --- | --- | --- |
-| 批判性文献综述与研究假设（指令 4—5） | [zh-CN](prompts/04-literature-review/critical-review-and-hypothesis/zh-CN.md) | [en-US](prompts/04-literature-review/critical-review-and-hypothesis/en-US.md) |
-
-### 05 — Research Design & Methodology｜研究设计与研究方法
-
-搭建方法章框架，覆盖范式、设计、样本、测量、实验审查与定性质量保障。
-
-| 指令 | 中文 | English |
-| --- | --- | --- |
-| 研究方法与设计（指令 6—9） | [zh-CN](prompts/05-research-methodology/research-methods-and-design/zh-CN.md) | [en-US](prompts/05-research-methodology/research-methods-and-design/en-US.md) |
-
-### 06 — Data Analysis｜数据分析与结果呈现
-
-组织结果章叙事、规范图表题注，以及统计 / 定性结果的学术化报告。
-
-| 指令 | 中文 | English |
-| --- | --- | --- |
-| 结果呈现与分析（指令 10—13） | [zh-CN](prompts/06-data-analysis/results-presentation-and-analysis/zh-CN.md) | [en-US](prompts/06-data-analysis/results-presentation-and-analysis/en-US.md) |
-
-### 07 — Academic Writing｜论文正文写作
-
-研究定位与问题构建，以及讨论、理论贡献、实践建议与结论撰写。
-
-| 指令 | 中文 | English |
-| --- | --- | --- |
-| 研究定位与问题构建（指令 1—3） | [zh-CN](prompts/07-academic-writing/research-positioning-problem-formulation/zh-CN.md) | [en-US](prompts/07-academic-writing/research-positioning-problem-formulation/en-US.md) |
-| 讨论、贡献与结论（指令 14—18） | [zh-CN](prompts/07-academic-writing/discussion-contribution-conclusion/zh-CN.md) | [en-US](prompts/07-academic-writing/discussion-contribution-conclusion/en-US.md) |
-
-### 09 — Final Review｜论文终稿检查
-
-全文逻辑一致性审查与学术语言润色。
-
-| 指令 | 中文 | English |
-| --- | --- | --- |
-| 全文审查与学术润色（指令 19—20） | [zh-CN](prompts/09-final-review/consistency-and-polishing/zh-CN.md) | [en-US](prompts/09-final-review/consistency-and-polishing/en-US.md) |
-
-> **Roadmap：** `08-revision-proofreading`（修改与语言润色专项）已预留目录，正式指令收录后会在此展示。
-
----
-
-## Quick Start
-
-1. 浏览上方写作阶段，找到当前任务。
-2. 打开对应 Markdown 文件（`zh-CN.md` 或 `en-US.md`）。
-3. 复制完整指令。
-4. 替换【填写】/ `[fill in]` 等占位内容。
-5. 补充研究背景、已有材料与约束条件。
-6. 将指令提交给你使用的 AI 模型。
-7. **人工审核**生成内容：核对事实、文献、数据与论证，再修订定稿。
-
-请根据学科、论文类型与学校要求调整指令。不要将 AI 输出未经审核直接作为最终学术成果。更完整的说明见 [Getting Started](docs/getting-started.md)。
-
----
+It does not write a thesis by itself, query paywalled databases, or invent citations and results.
 
 ## Why ScholarKit
 
-| 特点 | 说明 |
+A single prompt can draft a paragraph and still skip the decision of which research stage is active. A single oversized skill hides that decision inside one file. ScholarKit keeps the router, the stage skill, and the prompt separate, so a literature review is not asked to invent the papers it should have read.
+
+## Features
+
+- Twenty-two stage skills plus the `scholarkit` router.
+- The original ten bilingual prompt handbooks, left at their existing paths.
+- Sixty-four writing prompts and forty-one text-quality prompts, imported in full.
+- Local CSV, DOI, BibTeX, and Markdown checks. No API key is required.
+- A source catalog for 69 external candidates, with explicit non-copying rules.
+
+## Research capability map
+
+| Research stage | Skill | Main capabilities |
+| --- | --- | --- |
+| Topic discovery | `research-topic` | Feasible topic comparison |
+| Question | `research-question` | Main question, subquestions, hypotheses |
+| Gap | `research-gap` | Gap claims tied to supplied sources |
+| Literature | `literature-search` | Bilingual search protocol |
+| Literature | `literature-reading` | Evidence matrix |
+| Literature | `literature-review` | Thematic synthesis |
+| Literature | `systematic-review` | Protocol and user-supplied PRISMA counts |
+| Methodology | `research-design` | Design and claim limits |
+| Experiment | `experimental-design` | Factors, controls, sample-size inputs |
+| Instrument | `questionnaire-design` | Items and interview guides |
+| Data | `statistical-analysis` | CSV inspection and supplied output |
+| Data | `qualitative-analysis` | Coding and themes from supplied text |
+| Figure | `research-visualization` | Figure specs and Mermaid |
+| Writing | `thesis-writing` | Chapter responsibilities |
+| Writing | `academic-writing` | One section from supplied evidence |
+| Editing | `academic-editing` | Meaning-locked language edits |
+| Translation | `academic-translation` | Chinese-English academic translation |
+| Quality | `academic-text-quality` | Diagnosis before revision |
+| Review | `citation-verification` | DOI syntax and BibTeX fields |
+| Review | `manuscript-review` | Argument and methods review |
+| Submission | `response-to-reviewers` | Point-by-point replies from real comments |
+| Format | `latex-formatting` | Structure checks against a supplied template |
+
+## Skill catalog
+
+Canonical files live in `skills/<name>/SKILL.md`. The router is the root [SKILL.md](SKILL.md). Discovery copies live in `.cursor/skills`, `.claude/skills`, and `.agents/skills`.
+
+| Skill | Use when the task is |
 | --- | --- |
-| Stage-based Organization | 按论文写作阶段组织，而不是零散对话合集 |
-| Ready-to-use Prompts | 可直接复制使用，并按研究情境改写 |
-| Academic-focused Instructions | 面向学术任务：问题、证据、方法与规范 |
-| Bilingual Resources | 正式指令提供中英成对版本 |
-| Reusable Templates | 强调目标、步骤、输出结构与约束 |
-| Community Contributions | 欢迎按规范提交与改进指令 |
+| [research-topic](skills/research-topic/SKILL.md) | Choosing or narrowing a topic |
+| [research-question](skills/research-question/SKILL.md) | Writing a question or hypothesis |
+| [research-gap](skills/research-gap/SKILL.md) | Defending a gap with papers already in hand |
+| [literature-search](skills/literature-search/SKILL.md) | Building a search strategy |
+| [literature-reading](skills/literature-reading/SKILL.md) | Reading supplied papers |
+| [literature-review](skills/literature-review/SKILL.md) | Writing a review from a matrix |
+| [systematic-review](skills/systematic-review/SKILL.md) | Planning or recording a systematic review |
+| [research-design](skills/research-design/SKILL.md) | Selecting a design |
+| [experimental-design](skills/experimental-design/SKILL.md) | Specifying an experiment |
+| [questionnaire-design](skills/questionnaire-design/SKILL.md) | Drafting items or an interview guide |
+| [statistical-analysis](skills/statistical-analysis/SKILL.md) | Inspecting data or interpreting output |
+| [qualitative-analysis](skills/qualitative-analysis/SKILL.md) | Coding transcripts |
+| [research-visualization](skills/research-visualization/SKILL.md) | Planning a figure |
+| [thesis-writing](skills/thesis-writing/SKILL.md) | Planning thesis chapters |
+| [academic-writing](skills/academic-writing/SKILL.md) | Drafting one section |
+| [academic-editing](skills/academic-editing/SKILL.md) | Editing language |
+| [academic-translation](skills/academic-translation/SKILL.md) | Translating academic prose |
+| [academic-text-quality](skills/academic-text-quality/SKILL.md) | Repairing vague argument |
+| [citation-verification](skills/citation-verification/SKILL.md) | Auditing references |
+| [manuscript-review](skills/manuscript-review/SKILL.md) | Reviewing logic and methods |
+| [response-to-reviewers](skills/response-to-reviewers/SKILL.md) | Answering reviewer comments |
+| [latex-formatting](skills/latex-formatting/SKILL.md) | Checking format against a template |
 
----
+## Architecture
 
-## 适用场景
+```mermaid
+flowchart TD
+  task[Research task] --> router[scholarkit router]
+  router --> skill[One stage skill]
+  skill --> prompt[Named prompt]
+  skill --> reference[Reference note]
+  skill --> script[Local script]
+```
 
-与当前资源对应，ScholarKit 可辅助：
+`skills/` is the source of truth. Cursor, Claude Code, and Codex do not treat that folder as an installed skill directory. The sync script copies each skill into the directories those products document. Details are in [docs/architecture.md](docs/architecture.md).
 
-- 论文选题与研究问题构建  
-- 开题报告 / 研究计划撰写  
-- 文献检索策略与关键词生成  
-- 批判性文献综述与假设推演  
-- 研究方法与研究设计  
-- 结果呈现与分析表述  
-- 引言、讨论、结论等正文写作  
-- 终稿逻辑审查与语言润色  
+## Installation
 
----
+The discovery copies are already in this repository. After you edit a skill, regenerate them:
 
-## 学术诚信
+```bash
+python scripts/sync_agent_skills.py
+python scripts/validate_skills.py
+```
 
-请务必阅读 [Academic Integrity](docs/academic-integrity.md)。摘要如下：
+`validate_skills.py` checks front matter, required sections, repository paths, and mirror equality. In this workspace it reported `OK skills=23` after sync: 22 stage skills and the router.
 
-- AI 是辅助工具，不是研究者的替代品。  
-- 不得伪造参考文献、实验数据或研究结果。  
-- 所有引用必须回到原始来源核实。  
-- 生成的分析与结论须经人工判断。  
-- 遵守所在学校与期刊关于 AI 使用的规定。  
+To install into the current user directories as well, run `python scripts/sync_agent_skills.py --user`. That writes under the home directory and was not part of the project self-check.
 
----
+Python 3 is enough. The scripts use the standard library, except `scripts/build_source_catalog.py`, which needs `openpyxl` only when regenerating the candidate catalog from the external workbook.
 
-## Documentation
+## Supported agents
 
-- [Getting Started（入门）](docs/getting-started.md) · [English](docs/getting-started.en-US.md)  
-- [Prompt Guidelines（指令规范）](docs/prompt-guidelines.md) · [English](docs/prompt-guidelines.en-US.md)  
-- [Academic Integrity（学术诚信）](docs/academic-integrity.md)  
+| Agent | Project path used here | What was checked |
+| --- | --- | --- |
+| Cursor | `.cursor/skills/<name>/SKILL.md` | Files match the canonical skills. This matches Cursor's documented project-skill layout. |
+| Claude Code | `.claude/skills/<name>/SKILL.md` | Files were written to the documented project path. Claude Code was not launched. |
+| Codex | `.agents/skills/<name>/SKILL.md` | Files were written to the documented project path. Codex was not launched. |
 
----
+A skill placed only in `skills/` will not be discovered by those three paths. Use the sync script rather than assuming a nested folder is installed.
+
+## Getting started
+
+Ask for one stage and provide the materials that stage names. Example:
+
+```text
+我是教育学硕士，方向是课堂反馈，只有一学期和公开问卷。
+请使用 research-topic，给我不超过三个做得完的题目，并标出新颖性尚未检索。
+```
+
+Then read the comparison table before opening another skill.
+
+## Usage examples
+
+1. **Master's topic.** Use `research-topic` with degree, field, time, and materials. Do not ask it to prove the topic is new.
+2. **Reading set and review matrix.** Use `literature-reading` on the papers you actually attach. Pass that matrix to `literature-review`.
+3. **Systematic review protocol.** Use `systematic-review` and say whether you have run the search. Counts stay blank until you supply them.
+4. **Experimental data.** Run `statistical-analysis` on the CSV or software output. It writes an analysis plan when the output is absent.
+5. **Discussion section.** Use `academic-writing` with the results and the papers you want to compare. It does not create findings.
+6. **Logic and methods check.** Use `manuscript-review` on the draft. Fatal issues are separated from wording.
+7. **Chinese academic editing.** Use `academic-editing` for language, or `academic-text-quality` when the paragraph could fit any topic.
+8. **Reviewer response.** Paste the real comments and use `response-to-reviewers`. Unfinished experiments stay unfinished.
+
+## Research workflows
+
+```mermaid
+flowchart LR
+  topic[Topic] --> question[Question]
+  question --> search[Search]
+  search --> read[Reading]
+  read --> review[Review or systematic review]
+  review --> design[Design]
+  design --> data[Analysis]
+  data --> draft[Section draft]
+  draft --> quality[Edit or quality check]
+  quality --> submit[Review and response]
+```
+
+Stop at the first missing input. A review cannot precede the matrix, and a results section cannot precede the output.
+
+## Prompt library
+
+| Group | Files | Role |
+| --- | --- | --- |
+| Original handbooks | 20 | Stage manuals in `prompts/01-topic-selection` through `prompts/09-final-review`, Chinese and English |
+| Writing library | 64 | `prompts/library/writing/P001.md` through `P064.md` |
+| Text quality | 41 | `prompts/library/aigc-quality/` |
+
+The index is [prompts/CATALOG.md](prompts/CATALOG.md). Original handbooks were not moved or shortened. Imported prompt bodies were copied from the source JSON without deletion.
+
+## Academic text quality
+
+`academic-text-quality` diagnoses templated prose before it rewrites. It asks for the missing study details, revises only where evidence exists, and checks that numbers and conclusions did not change.
+
+It does not predict or lower detector scores, and it does not insert errors or random wording. The boundary is [references/academic-writing/text-quality-boundaries.md](references/academic-writing/text-quality-boundaries.md).
+
+## References and sources
+
+Method notes live in `references/`. They link to EQUATOR, PRISMA, ICMJE, APA, IEEE, STROBE, and the NIST statistics handbook. They are working aids, not copies of those standards.
+
+External projects are listed in [references/skill-sources/catalog.md](references/skill-sources/catalog.md): 69 candidate rows and 10 index rows from the source workbook. Thirteen rows had a license file or GitHub license field checked on 2026-12-17 and were still not copied. One row is CC BY-NC 4.0. Fifty-five rows remain unconfirmed or have no LICENSE file.
+
+## External dependencies
+
+No skill calls a paid API. Literature search prepares queries; it does not log into CNKI, Web of Science, Scopus, or PubMed. DOI checking is syntactic. Regenerating the source catalog needs the external workbook and `openpyxl`.
+
+## Licensing
+
+There is no root `LICENSE`. [LICENSING.md](LICENSING.md) explains that omission. Third-party licenses stay with their projects.
+
+## Academic integrity
+
+Authors remain responsible for sources, data, and disclosure. Read [docs/academic-integrity.md](docs/academic-integrity.md). Skills must not fabricate references, statistics, interviews, or approvals.
+
+## Privacy and data handling
+
+Skills run inside your own agent session. This repository does not add telemetry. Do not paste identifiable transcripts, unpublished data, or reviewer-confidential files into a third-party model unless that sharing is allowed.
 
 ## Contributing
 
-欢迎提交新指令、改进已有内容或修正文档。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+See [CONTRIBUTING.md](CONTRIBUTING.md). New skills need a real workflow, not a title. Run the sync and validation scripts before a pull request. Do not add a root license file on the maintainer's behalf.
 
-贡献的指令须具备明确的论文写作应用场景；请勿提交鼓励伪造文献、数据或学术不端的内容。
+## Roadmap
 
----
+Not implemented, and not described above as available:
 
-## License
+- Live queries to bibliographic databases.
+- Domain laboratory skills such as the bioinformatics and chemistry wrappers in K-Dense.
+- Grant writing, CVs, posters, and paywalled-paper downloaders.
+- Binary DOCX pagination.
+- A chosen repository license.
 
-开源许可证待维护者确认 / Open-source license to be selected by the maintainer.
+## Changelog
 
----
+See [CHANGELOG.md](CHANGELOG.md).
 
-<p align="center">
-  <sub>ScholarKit · Write Better Research.</sub>
-</p>
+## Acknowledgements
+
+The stage skills were written for this repository after inspecting repository layout and licenses, not by importing upstream skill text. Layout and license checks on 2026-12-17 included:
+
+- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills), MIT, 177 skill directories, not vendored.
+- [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills), CC BY-NC 4.0, link only.
+- [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills), Apache-2.0.
+- [SiluPanda/academic-researcher](https://github.com/SiluPanda/academic-researcher), MIT.
+- [muhammad1438/academic-writer-skills](https://github.com/muhammad1438/academic-writer-skills), MIT.
+- [kioiskio/academic-paper-skill](https://github.com/kioiskio/academic-paper-skill), MIT.
+- [xiaou61/thesis-skills](https://github.com/xiaou61/thesis-skills), no LICENSE file found.
+- [ustc-ai4science/academic-search](https://github.com/ustc-ai4science/academic-search), MIT, not wired in as a search backend.
+- [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills), MIT text in its LICENSE file.
+- [felixschrimpff/academic-writing-skill](https://github.com/felixschrimpff/academic-writing-skill), MIT repository license; its paper corpus was not copied.
+- [neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills), CC0-1.0 for the index only.
+
+The original ScholarKit prompt handbooks remain the writing core of the project.
