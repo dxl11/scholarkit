@@ -54,31 +54,31 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 ## 分类
 
-| | Category | Records |
+| | 分类 | 条数 |
 | --- | --- | ---: |
-| 01 | [01. Research Discovery](#01-research-discovery) | 7 |
-| 02 | [02. Literature Search](#02-literature-search) | 5 |
-| 03 | [03. Literature Review](#03-literature-review) | 5 |
-| 04 | [04. Research Methodology](#04-research-methodology) | 5 |
-| 05 | [05. Data Analysis](#05-data-analysis) | 14 |
-| 06 | [06. Scientific Visualization](#06-scientific-visualization) | 10 |
-| 07 | [07. Academic Writing](#07-academic-writing) | 3 |
-| 08 | [08. Academic Editing](#08-academic-editing) | 1 |
-| 09 | [09. Paper Review](#09-paper-review) | 2 |
-| 10 | [10. Thesis & Formatting](#10-thesis-and-formatting) | 3 |
-| 11 | [11. Research Collections](#11-research-collections) | 15 |
+| 01 | [研究选题与研究设计](#01-research-discovery) | 7 |
+| 02 | [学术文献检索](#02-literature-search) | 5 |
+| 03 | [文献阅读与综述](#03-literature-review) | 5 |
+| 04 | [研究方法与实验设计](#04-research-methodology) | 5 |
+| 05 | [科研数据与统计分析](#05-data-analysis) | 14 |
+| 06 | [科研图表与可视化](#06-scientific-visualization) | 10 |
+| 07 | [学术论文写作](#07-academic-writing) | 3 |
+| 08 | [学术编辑与语言优化](#08-academic-editing) | 1 |
+| 09 | [论文审查与投稿](#09-paper-review) | 2 |
+| 10 | [学位论文与论文排版](#10-thesis-and-formatting) | 3 |
+| 11 | [综合套件与索引](#11-research-collections) | 15 |
 
 第 11 类共 15 条：69 条候选里的 14 条套件或索引，加上索引表中的 [O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills)。
 
 <a id="collection"></a>
 
-## Skills Collection
+## 收录目录
 
 同一仓库里的不同技能分别保留。名称相近但仓库不同的项目也分别保留。介绍只依据候选摘要，不补写没有记录的数据库、平台或星标。
 
 <a id="01-research-discovery"></a>
 
-## 01. Research Discovery
+## 01. 研究选题与研究设计
 
 研究方向、选题、研究问题、研究空白和研究假设。这里只收录候选摘要明确写了构思或找空白的项目。构思结果是提案，不是研究发现。
 
@@ -182,7 +182,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="02-literature-search"></a>
 
-## 02. Literature Search
+## 02. 学术文献检索
 
 学术或技术信息检索。只有摘要写明检索对象的项目才放在这里：bioRxiv、arXiv 与 OpenReview、知网、专利现有技术，以及通过 Crossref、PubMed、arXiv、Semantic Scholar 生成 BibTeX。专利检索不是期刊论文检索。
 
@@ -258,7 +258,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="03-literature-review"></a>
 
-## 03. Literature Review
+## 03. 文献阅读与综述
 
 论文阅读、文献比较、整合综述和 PRISMA 系统综述。系统综述条目不包含 Meta-analysis 统计合并。综述类套件放在第 11 类，不拆成未核对的单项。
 
@@ -334,7 +334,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="04-research-methodology"></a>
 
-## 04. Research Methodology
+## 04. 研究方法与实验设计
 
 实验设计、联合分析问卷、临床试验方案起草、基金申请结构，以及 Lean 4 形式化证明。临床试验方案只作写作辅助。Lean 4 不是通用实验设计工具。
 
@@ -410,7 +410,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="05-data-analysis"></a>
 
-## 05. Data Analysis
+## 05. 科研数据与统计分析
 
 数据字典、数据集检索、机器学习实验记录、复现材料和统计分析。多数项目面向特定方法或特定软件，不能当成通用统计包。
 
@@ -612,7 +612,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="06-scientific-visualization"></a>
 
-## 06. Scientific Visualization
+## 06. 科研图表与可视化
 
 论文插图和科研图示，包括 TikZ、Draw.io、Mermaid、Matplotlib，以及生物医学机制图和方法图。
 
@@ -758,7 +758,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="07-academic-writing"></a>
 
-## 07. Academic Writing
+## 07. 学术论文写作
 
 面向具体写作任务的独立技能：CCF 会议论文、经济学论文，以及按目标期刊调整表达。覆盖多种体裁的写作套件见第 11 类。
 
@@ -806,7 +806,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="08-academic-editing"></a>
 
-## 08. Academic Editing
+## 08. 学术编辑与语言优化
 
 独立列出的英文学术文体项目。中文润色、翻译和回复信主要出现在第 11 类套件中；候选摘要没有单独写明这些能力的，不在这里另造条目。
 
@@ -826,7 +826,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="09-paper-review"></a>
 
-## 09. Paper Review
+## 09. 论文审查与投稿
 
 引用核验，以及会议海报这种投稿辅助。同行评审和审稿回复没有单独的已核对技能，相关套件在第 11 类。
 
@@ -860,7 +860,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="10-thesis-and-formatting"></a>
 
-## 10. Thesis & Formatting
+## 10. 学位论文与论文排版
 
 参考文献格式、中文 DOCX，以及中文学位论文 LaTeX。学校和期刊模板以当年官方文件为准。
 
@@ -908,7 +908,7 @@ ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和
 
 <a id="11-research-collections"></a>
 
-## 11. Research Collections
+## 11. 综合套件与索引
 
 多技能套件和资源索引。索引负责发现项目，套件负责容纳多项技能。两者都不是一个可以单独完成某项科研任务的技能。
 
