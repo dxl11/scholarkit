@@ -31,7 +31,7 @@
   &nbsp;·&nbsp;
   <a href="#license"><strong>许可</strong></a>
   &nbsp;·&nbsp;
-  <a href="README.md">English</a>
+  <a href="README.en-US.md">English</a>
 </p>
 
 <a id="about"></a>

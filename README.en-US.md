@@ -31,7 +31,7 @@
   &nbsp;·&nbsp;
   <a href="#license"><strong>License</strong></a>
   &nbsp;·&nbsp;
-  <a href="README.zh-CN.md">中文</a>
+  <a href="README.md">中文</a>
 </p>
 
 <a id="about"></a>

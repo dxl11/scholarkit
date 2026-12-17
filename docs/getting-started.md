@@ -14,7 +14,7 @@ Skill 不会在缺少文献或数据时补造结果。安装位置和验证方�
 
 ## 如何找到指令
 
-1. 打开 [指令总目录](../prompts/CATALOG.md)。中文资源目录见 [README.zh-CN.md](../README.zh-CN.md)。  
+1. 打开 [指令总目录](../prompts/CATALOG.md)。中文资源目录见 [README.md](../README.md)。  
 2. 原有手册仍在 `prompts/` 的阶段目录中，文件名是 `zh-CN.md` 或 `en-US.md`。  
 3. 新接入的 64 条和 41 条在 `prompts/library/`。
 
@@ -90,4 +90,4 @@ A：可在 Issue 中提出需求，或按 [CONTRIBUTING.md](../CONTRIBUTING.md) 
 
 - 阅读 [Prompt Guidelines](prompt-guidelines.md)  
 - 阅读 [Academic Integrity](academic-integrity.md)  
-- 返回 [中文 README](../README.zh-CN.md) 浏览收录的科研 Skills。写作指令见 [指令总目录](../prompts/CATALOG.md)。  
+- 返回 [中文 README](../README.md) 浏览收录的科研 Skills。写作指令见 [指令总目录](../prompts/CATALOG.md)。  
