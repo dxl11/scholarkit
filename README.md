@@ -6,1158 +6,1153 @@
 
 <p align="center">Academic Research Skills Collection</p>
 
-<p align="center">科研与学术写作 Skills 精选资源库。</p>
-
 <p align="center">
-  A curated collection of open-source and community-developed GitHub Skills for academic research, scientific writing, literature discovery, data analysis, and scholarly publishing.
+  A curated collection of GitHub-based Skills for academic research, scientific writing, literature discovery, research methodology, data analysis, and scholarly publishing.
 </p>
 
 <p align="center">
-  精选 GitHub 上优秀的科研与学术写作 Skills，涵盖研究选题、文献检索、文献综述、实验设计、数据分析、论文写作、学术润色与同行评审等领域，帮助研究者快速发现实用科研工具。
+  70 Catalog Entries
+  &nbsp;·&nbsp;
+  11 Research Categories
+  &nbsp;·&nbsp;
+  Bilingual Documentation
+  &nbsp;·&nbsp;
+  <a href="LICENSING.md">Root License Not Yet Selected</a>
 </p>
 
 <p align="center">
-  <img alt="69 catalog records" src="https://img.shields.io/badge/catalog-69%20records-159B8D?style=flat-square" />
-  <img alt="Chinese and English" src="https://img.shields.io/badge/languages-zh%20%7C%20en-173B37?style=flat-square" />
-  <a href="LICENSING.md"><img alt="Root license not selected" src="https://img.shields.io/badge/license-not%20selected-72807B?style=flat-square" /></a>
-</p>
-
-<p align="center">
-  <a href="#about"><strong>关于</strong></a>
+  <a href="#about"><strong>About</strong></a>
   &nbsp;·&nbsp;
-  <a href="#categories"><strong>分类</strong></a>
+  <a href="#categories"><strong>Categories</strong></a>
   &nbsp;·&nbsp;
-  <a href="#collection"><strong>精选</strong></a>
+  <a href="#collection"><strong>Collection</strong></a>
   &nbsp;·&nbsp;
-  <a href="#contribution"><strong>贡献</strong></a>
+  <a href="#contribution"><strong>Contribution</strong></a>
   &nbsp;·&nbsp;
-  <a href="#license"><strong>许可</strong></a>
+  <a href="#license"><strong>License</strong></a>
   &nbsp;·&nbsp;
-  <a href="README.en-US.md">English</a>
+  <a href="README.zh-CN.md">中文</a>
 </p>
 
 <a id="about"></a>
 
-## 关于 ScholarKit
+## About ScholarKit
 
-ScholarKit 收集和整理 GitHub 上与科研、论文写作相关的 Skills。
+ScholarKit collects, organizes, and presents GitHub skills for academic research and scholarly writing.
 
-Agent Skills 变多以后，研究者可以用它们辅助文献工作、实验设计、数据处理、论文起草和修改。这些项目散落在不同仓库里，很难一眼看出哪一个适合自己的任务。
+Those projects sit in separate repositories. Graduate students, researchers, and developers need a way to see which one fits topic selection, search, review, design, analysis, writing, or submission.
 
-ScholarKit 按科研任务整理这些项目，方便研究生、科研人员和开发者浏览、比较，再打开原始仓库。
+This repository sorts them by research task and links to the original project. Behavior, install steps, dependencies, and license terms come from that project. ScholarKit does not run the skills and does not speak for their authors.
 
-本仓库负责收集、分类和介绍。功能、安装方式和许可证以原始 GitHub 仓库为准。ScholarKit 不代表任何被收录项目，也不运行这些项目。
-
-候选来自 2026-12-16 至 2026-12-17 整理的 69 条记录，另加资源索引表中的 1 个独立目录。69 条并不等于 69 个可单独执行的技能：索引和套件放在第 11 类。字段和审核备注见 [references/skill-sources/catalog.md](references/skill-sources/catalog.md)。
+The catalog shows 70 entries: 69 original candidate records plus 1 additional index. Indexes and multi-skill suites are not single skills that perform one research task. Field notes are in [references/skill-sources/catalog.md](references/skill-sources/catalog.md).
 
 <a id="categories"></a>
 
-## 分类
+## Categories
 
-| | 分类 | 条数 |
+| | Category | Entries |
 | --- | --- | ---: |
-| 01 | [研究选题与研究设计](#01-research-discovery) | 7 |
-| 02 | [学术文献检索](#02-literature-search) | 5 |
-| 03 | [文献阅读与综述](#03-literature-review) | 5 |
-| 04 | [研究方法与实验设计](#04-research-methodology) | 5 |
-| 05 | [科研数据与统计分析](#05-data-analysis) | 14 |
-| 06 | [科研图表与可视化](#06-scientific-visualization) | 10 |
-| 07 | [学术论文写作](#07-academic-writing) | 3 |
-| 08 | [学术编辑与语言优化](#08-academic-editing) | 1 |
-| 09 | [论文审查与投稿](#09-paper-review) | 2 |
-| 10 | [学位论文与论文排版](#10-thesis-and-formatting) | 3 |
-| 11 | [综合套件与索引](#11-research-collections) | 15 |
+| 01 | [Research Discovery](#01-research-discovery) | 7 |
+| 02 | [Literature Search](#02-literature-search) | 5 |
+| 03 | [Literature Review](#03-literature-review) | 5 |
+| 04 | [Research Methodology](#04-research-methodology) | 5 |
+| 05 | [Data Analysis](#05-data-analysis) | 14 |
+| 06 | [Scientific Visualization](#06-scientific-visualization) | 10 |
+| 07 | [Academic Writing](#07-academic-writing) | 3 |
+| 08 | [Academic Editing](#08-academic-editing) | 1 |
+| 09 | [Paper Review](#09-paper-review) | 2 |
+| 10 | [Thesis and Formatting](#10-thesis-and-formatting) | 3 |
+| 11 | [Research Collections](#11-research-collections) | 15 |
 
-第 11 类共 15 条：69 条候选里的 14 条套件或索引，加上索引表中的 [O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills)。
+Section 11 has 15 entries: 14 suites or indexes from the 69 records, plus [O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills) from the index sheet.
 
 <a id="collection"></a>
 
-## 收录目录
+## Collection
 
-同一仓库里的不同技能分别保留。名称相近但仓库不同的项目也分别保留。介绍只依据候选摘要，不补写没有记录的数据库、平台或星标。
+Different skills in one repository are listed separately. Similar names in different repositories are kept separate. The notes follow the skill file or repository home page read on 2026-12-17. They do not add databases, platforms, or star counts that those files do not state.
 
 <a id="01-research-discovery"></a>
 
-## 01. 研究选题与研究设计
+## 01. Research Discovery
 
-研究方向、选题、研究问题、研究空白和研究假设。这里只收录候选摘要明确写了构思或找空白的项目。构思结果是提案，不是研究发现。
+Skills that turn an observation into hypotheses, look for gaps, and shape a topic. They belong before a project is fixed. The output is a proposal, not a finding.
 
 ### [Hypothesis Generation](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/hypothesis-generation)
 
-把观察转化为可检验假设；提出竞争性解释、区分性预测和预注册分析方案。假设是待验证方案，不是研究发现。
+Turns an observation into a testable plan: candidate hypotheses, rival explanations, causal or associational claims, discriminating predictions, measurements, and a preregistration-ready analysis. The skill file says a hypothesis is a proposal, not a finding, fact, or recommendation. Bundled scripts use the local Python standard library only, with no network and no credentials. Use it before an experiment, when a preliminary observation still needs a transparent test.
 
-**适用场景：** 理工科研究生、科研人员
+**Use:** STEM researchers turning an observation into a test plan
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Research · Hypothesis
+**Tags:** Research · Hypothesis
 
-**Repository：** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
+**Repository:** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Scientific Brainstorming](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/scientific-brainstorming)
 
-将创意生成与证据判断分离，包含独立构思、显式假设、反向审查和决策记录。输出是研究提案，不是研究发现。
+Separates early direction-finding into independent idea generation, explicit assumptions, adversarial review, and a decision log. The skill file keeps ideation, evidence assessment, and hypothesis testing apart, and states that brainstorming cannot validate a hypothesis. The core workflow does not need a network; optional scripts stay on the local standard library. Use it when a topic is still open and several directions need comparison.
 
-**适用场景：** 科研选题、跨学科研究团队
+**Use:** Labs and teams comparing early research directions
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Research · Ideation
+**Tags:** Research · Ideation
 
-**Repository：** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
+**Repository:** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Archora: Hypothesis](https://github.com/richard-kim-79/archora-skills/tree/HEAD/skills/hypothesis)
 
-依据用户笔记与材料生成结构化、可证伪的研究假设。
+Reads the notes and documents the user supplies, extracts themes, and produces four to six falsifiable hypotheses with high, medium, or low confidence based on evidence in that material. The skill file asks for specific, refutable claims that trace back to the supplied content rather than general knowledge. No license file was detected; a MIT line in the skill front matter is not a repository license. Use it when existing notes need structured hypotheses.
 
-**适用场景：** 研究构思、假设形成
+**Use:** Ideation from notes the researcher already has
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Research · Hypothesis
+**Tags:** Research · Hypothesis
 
-**Repository：** [richard-kim-79/archora-skills](https://github.com/richard-kim-79/archora-skills)
+**Repository:** [richard-kim-79/archora-skills](https://github.com/richard-kim-79/archora-skills)
 
-**License：** 未确认。2026-12-17 未检测到许可证文件。候选表记录 Skill 文件头自称 MIT，这不能当作仓库许可。
+**License:** Not confirmed. No license file was detected on 2026-12-17. A MIT claim in the skill front matter is not a repository license.
 
 ### [Research Gap Finder](https://github.com/chtc66/academic-skills/tree/HEAD/research-gap-finder)
 
-从文献和早期想法中识别有依据的研究空白，避免强行宣称创新。没有检索到，不能直接当成研究空白。
+Given a topic, a set of papers, or an early idea, it maps existing coverage, method lines, bottlenecks, and controversies, then suggests possible gaps and small entry questions. The skill file distinguishes a real gap from incomplete reading, and it downgrades the result to an unverified lead when the papers are few. Use it while narrowing a thesis topic. A search miss is not novelty.
 
-**适用场景：** 硕博论文选题、文献综述
+**Use:** Thesis topics and gap framing before a review
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Research · Gap
+**Tags:** Research · Gap
 
-**Repository：** [chtc66/academic-skills](https://github.com/chtc66/academic-skills)
+**Repository:** [chtc66/academic-skills](https://github.com/chtc66/academic-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Literature Weakness Scanner](https://github.com/flonat/flonat-research/tree/HEAD/skills/weakness-scanner)
 
-扫描文献中的薄弱论证、未支撑假设和相互矛盾的发现，辅助寻找研究缺口。矛盾核验可能依赖外部命令行工具。
+Scans a literature set for recurring weak arguments, unsupported assumptions, and findings contradicted elsewhere. The skill file expects a bibliography, a paper directory, or roughly ten to twenty papers, and it reviews other people's work rather than peer-reviewing the user's manuscript. Contradiction checks may call an external search tool. Use it before writing a contribution statement.
 
-**适用场景：** 文献综述、研究问题论证
+**Use:** Stress-testing a set of papers before a contribution claim
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Research · Literature
+**Tags:** Research · Literature
 
-**Repository：** [flonat/flonat-research](https://github.com/flonat/flonat-research)
+**Repository:** [flonat/flonat-research](https://github.com/flonat/flonat-research)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Brainstorming Research Ideas](https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/HEAD/21-research-ideation/brainstorming-research-ideas)
 
-通过结构化构思框架提出研究方向，适合启动新课题或重新审视研究方向。只辅助构思，不证明创新性。
+Uses ten complementary ideation frames, including problem-first and solution-first starting points, to move from a vague interest to a defensible direction. The skill file says not to use it once the question is already defined, or when the need is experimental design or a literature review. It does not prove that an idea is novel. Use it for a new topic, a pivot, or a lab brainstorm. Each frame targets a different mode of thinking and can be used alone or together.
 
-**适用场景：** 课题组、研究生、科研工作者
+**Use:** Starting or pivoting a research direction
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Research · Ideation
+**Tags:** Research · Ideation
 
-**Repository：** [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)
+**Repository:** [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Claude Scholar: Research Ideation](https://github.com/Galaxy-Dawn/claude-scholar/tree/HEAD/skills/research-ideation)
 
-以 5W1H、系统综述、多维研究缺口分析和 SMART 问题形成研究计划。依赖 Zotero MCP 等外部能力。
+Turns a vague idea into a traceable research contract: question, hypothesis, evidence needs, falsification criteria, method choice, and the next action. The skill file includes 5W1H brainstorming and says web search can consult sources such as arXiv and Google Scholar. That is a startup workflow, not a completed search. Use it at the beginning of a doctoral project; search depends on the host environment. It does not include a database client; search depends on the host environment.
 
-**适用场景：** 科研选题、博士课题构思
+**Use:** Early project planning, including doctoral topics
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Research · Planning
+**Tags:** Research · Planning
 
-**Repository：** [Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar)
+**Repository:** [Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 <a id="02-literature-search"></a>
 
-## 02. 学术文献检索
+## 02. Literature Search
 
-学术或技术信息检索。只有摘要写明检索对象的项目才放在这里：bioRxiv、arXiv 与 OpenReview、知网、专利现有技术，以及通过 Crossref、PubMed、arXiv、Semantic Scholar 生成 BibTeX。专利检索不是期刊论文检索。
+Search skills whose files name a real source: preprints, conference feeds, CNKI, patents, or paper identifiers. Patent search is not journal search. Check access and APIs first.
 
 ### [bioRxiv Database Search](https://github.com/OpenLAIR/dr-claw/tree/HEAD/skills/biorxiv-database)
 
-按关键词、作者、时间范围和学科类别检索 bioRxiv 预印本元数据并获取 PDF。预印本需要和正式发表版本区分开。
+Searches bioRxiv preprints in Python. The skill file supports keyword, author, date, and subject-category queries, returns JSON with titles, abstracts, DOIs, and citation fields, and can download PDFs. Keywords default to the title and abstract. Results are preprints and should be distinguished from the published version. Use it to track recent life-science preprints. It can also follow one author across a date range.
 
-**适用场景：** 生命科学研究者
+**Use:** Life scientists searching bioRxiv
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Literature · bioRxiv
+**Tags:** Literature · bioRxiv
 
-**Repository：** [OpenLAIR/dr-claw](https://github.com/OpenLAIR/dr-claw)
+**Repository:** [OpenLAIR/dr-claw](https://github.com/OpenLAIR/dr-claw)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION，无法识别具体许可证。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17, so the license could not be identified.
 
 ### [CCF Literature Monitor](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-literature-monitor)
 
-监控 arXiv、OpenReview 和会议论文源，发现与研究想法相近的论文。
+Watches arXiv, OpenReview, conference and journal feeds, labs, and named competitors for new work that overlaps a current idea. The skill file asks for dated evidence and for what changed since the last scan, and it labels overlap as relax, research, or follow-up. It is not the broader related-work searcher in the same repository. Coverage can change. Use it for a recurring computer-science watch.
 
-**适用场景：** 计算机学科研究者
+**Use:** Computer-science researchers monitoring new papers
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Literature · arXiv
+**Tags:** Literature · arXiv
 
-**Repository：** [mikubaka88/CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills)
+**Repository:** [mikubaka88/CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [CNKI Skills](https://github.com/cookjohn/cnki-skills/tree/HEAD/skills/cnki-search)
 
-通过 Chrome DevTools 浏览器自动化检索知网并提取元数据。不能绕过知网的访问权限。
+Opens the CNKI search page through Chrome DevTools and, for Chinese or English keywords, returns the result count plus title, link, author, journal, and date. The skill file includes a check for whether a captcha is actually visible. It depends on the user's own lawful access and must not bypass CNKI controls. No license file was detected. Use it only with an authorized CNKI session. To open one hit, the skill file says to use the result link directly.
 
-**适用场景：** 中文论文作者、高校用户
+**Use:** Chinese-literature search where the user already has CNKI access
 
-**类型：** 套件中的技能
+**Type:** Skill inside a suite
 
-**Tags：** Literature · CNKI
+**Tags:** Literature · CNKI
 
-**Repository：** [cookjohn/cnki-skills](https://github.com/cookjohn/cnki-skills)
+**Repository:** [cookjohn/cnki-skills](https://github.com/cookjohn/cnki-skills)
 
-**License：** 未确认。2026-12-17 未检测到许可证文件，不表示可以复制、修改或再分发。
+**License:** Not confirmed. No license file was detected on 2026-12-17. That does not permit copying, modification, or redistribution.
 
 ### [Patent Research](https://github.com/borghei/Claude-Skills/tree/HEAD/research/patent)
 
-开展专利现有技术检索、知识产权图谱与可专利性初步评估。不能替代专利代理师的法律意见。
+Helps plan a prior-art search, maps a supplied patent list by owner, class, and year, and checks an invention against patentability criteria. Freedom-to-operate can also be discussed. The skill file expects an invention description, CPC or IPC classes, and target jurisdictions. This is not journal search and not a patent attorney's opinion. The front matter says MIT plus Commons Clause; the repository SPDX remains unidentified.
 
-**适用场景：** 技术研究、成果转化
+**Use:** Prior-art search and IP landscaping, not journal search
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Search · Patent
+**Tags:** Search · Patent
 
-**Repository：** [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills)
+**Repository:** [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION。候选表记录 Skill 文件头自称 MIT，这不能当作仓库许可。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17. The skill front matter says MIT plus Commons Clause, which is not a repository license.
 
 ### [Wenxian](https://github.com/njzjz/wenxian/tree/HEAD/skill)
 
-根据 DOI、PMID、arXiv ID 或论文标题查询 Crossref、PubMed、arXiv、Semantic Scholar 等生成 BibTeX。
+Converts a DOI, PMID, arXiv ID, or paper title into BibTeX, plain text, or Markdown references. The skill file says it queries those identifiers and needs Python 3.10 or newer, with uv recommended. It builds citation entries, not a literature review. The license is LGPL-3.0, and redistribution duties follow that text. Titles with spaces need quoting, as the tool describes. It does not judge whether a paper supports a claim.
 
-**适用场景：** 引用条目整理、文献库维护
+**Use:** Building BibTeX and other citation entries
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Search · BibTeX
+**Tags:** Search · BibTeX
 
-**Repository：** [njzjz/wenxian](https://github.com/njzjz/wenxian)
+**Repository:** [njzjz/wenxian](https://github.com/njzjz/wenxian)
 
-**License：** LGPL-3.0（GitHub SPDX，2026-12-17）。再分发义务以许可证原文为准。
+**License:** LGPL-3.0 (GitHub SPDX, 2026-12-17). Redistribution duties follow the license text.
 
 <a id="03-literature-review"></a>
 
-## 03. 文献阅读与综述
+## 03. Literature Review
 
-论文阅读、文献比较、整合综述和 PRISMA 系统综述。系统综述条目不包含 Meta-analysis 统计合并。综述类套件放在第 11 类，不拆成未核对的单项。
+Close reading, comparison across papers, and PRISMA review writing, after papers are in hand. The systematic-review entry does not pool statistics or replace a finished search.
 
 ### [Critical Integrative Review](https://github.com/ozzyzhou99/critical-integrative-review-skill/tree/HEAD/write-critical-literature-review)
 
-围绕核心问题构建理论发展型综述，使用主张—来源账本和综合矩阵，避免逐篇摘要堆砌。综述必须依据真实文献，不能编造研究空白。
+Designs a critical integrative review around one question: compare traditions, keep a claim-source ledger, a synthesis matrix, and a gap ledger, and develop bounded propositions. The skill file forbids treating a stack of abstracts as a review, and it forbids the word systematic unless a search protocol exists. A seed reading list is not representative evidence. Use it to plan or restructure a conceptual or methodological review.
 
-**适用场景：** 硕博论文文献综述、理论综述
+**Use:** Theory-building and thesis literature reviews
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Review · Synthesis
+**Tags:** Review · Synthesis
 
-**Repository：** [ozzyzhou99/critical-integrative-review-skill](https://github.com/ozzyzhou99/critical-integrative-review-skill)
+**Repository:** [ozzyzhou99/critical-integrative-review-skill](https://github.com/ozzyzhou99/critical-integrative-review-skill)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Paper Analyzer](https://github.com/zsyggg/paper-craft-skills/tree/HEAD/skills/paper-analyzer)
 
-将学术论文转成详细 HTML 阅读稿，包含代码搜索、公式渲染和图示。
+Turns a paper into a shareable HTML essay. The skill file requires six steps: obtain the full text, look for public code, analyze the method, choose a style, write the page, and review it. The academic style asks for rendered formulas and cited figures. Code and formulas still need checking against the source. No license file was detected. Use it for a close reading of one paper, not as an independent verification of the claims. The academic style sets its own minimum for formulas and figure citations.
 
-**适用场景：** 论文精读、科研入门
+**Use:** Close reading of a single paper
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Review · Reading
+**Tags:** Review · Reading
 
-**Repository：** [zsyggg/paper-craft-skills](https://github.com/zsyggg/paper-craft-skills)
+**Repository:** [zsyggg/paper-craft-skills](https://github.com/zsyggg/paper-craft-skills)
 
-**License：** 未确认。2026-12-17 未检测到许可证文件，不表示可以复制、修改或再分发。
+**License:** Not confirmed. No license file was detected on 2026-12-17. That does not permit copying, modification, or redistribution.
 
 ### [Paper2Scroll](https://github.com/khuang9104/paper2scroll/tree/HEAD/skills/paper2scroll)
 
-将论文转换为带来源依据的纵向信息图，输出主张—证据表和跨论文综合图。
+Makes one standalone vertical figure per PDF, plus a claim-evidence table; several sources also get one to five synthesis figures. The skill file puts accuracy ahead of compression and appearance, and the language is configurable, including a bilingual default. The figures aid reading; claims still need to be checked against the source. Use it to compare papers or explain them in a seminar. Different versions of the same study each get a figure, with the relationship labeled.
 
-**适用场景：** 论文摘要展示、文献比较
+**Use:** Visual comparison across paper PDFs
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Review · Comparison
+**Tags:** Review · Comparison
 
-**Repository：** [khuang9104/paper2scroll](https://github.com/khuang9104/paper2scroll)
+**Repository:** [khuang9104/paper2scroll](https://github.com/khuang9104/paper2scroll)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [SLR PRISMA](https://github.com/keemanxp/slr-prisma)
 
-按 PRISMA 2020 清单推进系统综述，生成 Word 手稿、PRISMA 流程图及 APA 7 参考文献。不包含 Meta-analysis 的统计合并。
+Walks a systematic review through the 27-item PRISMA 2020 checklist, including inclusion rules, how to write a search strategy, study selection, risk of bias, and narrative synthesis. The skill file produces a journal-style Word manuscript, an annotated flow diagram, and APA 7th references. It does not pool statistics for a meta-analysis, and it does not replace a search that has already been run. The checklist is for drafting section by section. It does not mean a database search has been executed.
 
-**适用场景：** 系统综述、范围综述
+**Use:** Writing or auditing a PRISMA systematic review
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Review · PRISMA
+**Tags:** Review · PRISMA
 
-**Repository：** [keemanxp/slr-prisma](https://github.com/keemanxp/slr-prisma)
+**Repository:** [keemanxp/slr-prisma](https://github.com/keemanxp/slr-prisma)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION，无法识别具体许可证。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17, so the license could not be identified.
 
 ### [Surveying Literature](https://github.com/chgagne/claude-skills-research/tree/HEAD/surveying-literature)
 
-通过引用图谱和独立主题检索拓展相关工作，评价候选论文对创新性主张的影响。没有检索到，不等于文献不存在。
+Starts from a draft and looks for related work it missed. The skill file builds a small set of precise queries around a method, system, or author, uses web search, and treats a citation-graph script as optional. It says an empty result does not mean the literature is empty, and the search is opt-in rather than a built-in database. Use it before a novelty claim, not as a systematic review.
 
-**适用场景：** Related Work、研究新颖性核查
+**Use:** Checking what a related-work section missed
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Review · Related Work
+**Tags:** Review · Related Work
 
-**Repository：** [chgagne/claude-skills-research](https://github.com/chgagne/claude-skills-research)
+**Repository:** [chgagne/claude-skills-research](https://github.com/chgagne/claude-skills-research)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 <a id="04-research-methodology"></a>
 
-## 04. 研究方法与实验设计
+## 04. Research Methodology
 
-实验设计、联合分析问卷、临床试验方案起草、基金申请结构，以及 Lean 4 形式化证明。临床试验方案只作写作辅助。Lean 4 不是通用实验设计工具。
+Experiment design, conjoint studies, clinical protocols, grant structure, and Lean 4 proof. The fields differ. A protocol draft does not replace ethics or regulatory review.
 
 ### [Clinical Trial Protocol](https://github.com/anthropics/healthcare/tree/HEAD/plugins/healthcare/skills/clinical-trial-protocol)
 
-按阶段起草医疗器械或药物临床试验方案，支持相似注册试验调研。只作方案写作辅助，不能代替伦理审查或法规审查。
+Drafts a clinical-trial protocol for a drug or medical device. The skill file also describes looking up similar trials, regulatory guidance, and published protocols. The workflow is modular. No license file was detected. It is a writing aid and does not replace ethics review, regulatory review, or the sponsor's responsibility. Use it when clinicians need a protocol draft. Similar-trial lookup and the protocol text are separate steps that can be resumed.
 
-**适用场景：** 临床研究人员
+**Use:** Drafting a drug or device trial protocol
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Methods · Clinical Protocol
+**Tags:** Methods · Clinical Protocol
 
-**Repository：** [anthropics/healthcare](https://github.com/anthropics/healthcare)
+**Repository:** [anthropics/healthcare](https://github.com/anthropics/healthcare)
 
-**License：** 未确认。2026-12-17 未检测到许可证文件，不表示可以复制、修改或再分发。
+**License:** Not confirmed. No license file was detected on 2026-12-17. That does not permit copying, modification, or redistribution.
 
 ### [Conjoint Experiment Designer](https://github.com/scdenney/open-science-skills/tree/HEAD/plugin/skills/conjoint-design)
 
-规划联合分析问卷实验，覆盖属性结构、随机化、正交性、统计功效和 AMCE/AMIE 估计。
+Designs a conjoint or factorial-vignette experiment: attribute structure, randomization limits, effective sample size, forced choice or rating, and estimands such as AMCE, marginal means, and AMIE. The skill file says a conjoint is the wrong tool for a single treatment or for attributes that cannot be randomized independently. The SPDX license is unidentified. Use it while designing a marketing, social, or policy survey, not to analyze an export.
 
-**适用场景：** 市场研究、社会科学、政策研究
+**Use:** Designing conjoint and vignette experiments
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Methods · Survey Experiment
+**Tags:** Methods · Survey Experiment
 
-**Repository：** [scdenney/open-science-skills](https://github.com/scdenney/open-science-skills)
+**Repository:** [scdenney/open-science-skills](https://github.com/scdenney/open-science-skills)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION，无法识别具体许可证。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17, so the license could not be identified.
 
 ### [Experimental Design](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/experimental-design)
 
-设计随机化、区组、析因、交叉、整群和自适应实验方案。不能代替伦理审批。
+Chooses the study structure before data collection: randomization, blocking, factorial or fractional-factorial layouts, response surfaces, crossover, repeated measures, cluster randomization, and sequential designs. The skill file sends sample-size calculation to another skill and keeps analysis of existing data separate. Design matrices need Python with numpy, pandas, and pydoe. It does not replace ethics approval. Use it while planning an experiment in science, engineering, or medicine.
 
-**适用场景：** 实验科学、工程与医学科研
+**Use:** Planning assignment and controls before data collection
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Methods · Experiment
+**Tags:** Methods · Experiment
 
-**Repository：** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
+**Repository:** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Lean 4 Theorem Proving](https://github.com/cameronfreer/lean4-skills/tree/HEAD/plugins/lean4/skills/lean4)
 
-使用 Lean 4/mathlib 形式化数学命题，查找引理、检查公理并寻找反例。用于形式化证明，不是通用数学写作工具。
+Edits Lean 4 proofs, debugs build errors, searches mathlib for lemmas, checks sorries and axioms, and looks for counterexamples. The skill file says not to use it for Coq, Isabelle, or other provers. It depends on a local Lean and mathlib installation and is not a general mathematics-writing tool. Use it for formal proof in mathematics or theoretical computer science. It searches mathlib for an existing lemma before writing a new proof. A build with no sorry is what the skill treats as an accepted proof.
 
-**适用场景：** 数学、理论计算机科学
+**Use:** Lean 4 and mathlib formalization
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Methods · Formal Proof
+**Tags:** Methods · Formal Proof
 
-**Repository：** [cameronfreer/lean4-skills](https://github.com/cameronfreer/lean4-skills)
+**Repository:** [cameronfreer/lean4-skills](https://github.com/cameronfreer/lean4-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Grant Proposal Skill](https://github.com/borghei/Claude-Skills/tree/HEAD/research/grants)
 
-规划科研基金申请书结构、资助方匹配评估与预算设计。资助指南和预算规则以当年官方文件为准。
+Checks whether a funder and a specific call are worth an application, then reviews proposal structure, narrative, budget, and common pre-submission failures. The skill file names government, foundation, and SBIR-style calls as examples, but it requires the user's actual solicitation. The front matter says MIT plus Commons Clause; the repository SPDX is unidentified. Use it to structure an application. The current official call still governs. Page limits, review criteria, and the budget have to follow the user's solicitation, not a fixed template.
 
-**适用场景：** 项目申请、基金申请书
+**Use:** Grant fit, structure, and budget before submission
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Methods · Grant
+**Tags:** Methods · Grant
 
-**Repository：** [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills)
+**Repository:** [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION。候选表记录 Skill 文件头自称 MIT，这不能当作仓库许可。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17. The skill front matter says MIT plus Commons Clause, which is not a repository license.
 
 <a id="05-data-analysis"></a>
 
-## 05. 科研数据与统计分析
+## 05. Data Analysis
 
-数据字典、数据集检索、机器学习实验记录、复现材料和统计分析。多数项目面向特定方法或特定软件，不能当成通用统计包。
+Data dictionaries, dataset search, experiment logs, leakage checks, and statistical or econometric analysis. Most entries are tied to one language or method.
 
 ### [Dataset Codebook Generator](https://github.com/Aperivue/medsci-skills/tree/HEAD/skills/generate-codebook)
 
-为表格数据生成 Markdown/JSON 数据字典；未知编码标记待查而不猜测。
+Builds a data dictionary for a table. The skill file accepts CSV, Excel, Parquet, Stata, and SAS, profiles each variable's type, levels, range, and missingness with a local pandas script, and writes Markdown plus JSON. Coded values whose meaning is not in the file are marked unknown rather than guessed. Data stays local. Use it as the first step in quantitative or medical data management. It can write Markdown only or JSON only, and it can cap how many category levels are expanded.
 
-**适用场景：** 定量研究、医学数据管理
+**Use:** Documenting variables in a tabular dataset
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Codebook
+**Tags:** Data · Codebook
 
-**Repository：** [Aperivue/medsci-skills](https://github.com/Aperivue/medsci-skills)
+**Repository:** [Aperivue/medsci-skills](https://github.com/Aperivue/medsci-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Dataset Discovery](https://github.com/OpenLAIR/dr-claw/tree/HEAD/skills/dataset-discovery)
 
-检索 Hugging Face、OpenML、GitHub 与论文引用中适配任务的数据集并去重排序。
+Searches Hugging Face, OpenML, GitHub, and paper sources for datasets that fit a task, then deduplicates them and lists source, size, license, and link. The skill file allows filters for modality and scale. A hit is not permission to train or publish; dataset licenses, personal data, and scope still need their own check. The SPDX license is unidentified. Use it when a machine-learning project needs data. After deduplication and ranking it returns at most thirty rows by default, including downloads and tags.
 
-**适用场景：** 机器学习、计算科研
+**Use:** Finding machine-learning datasets
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Datasets
+**Tags:** Data · Datasets
 
-**Repository：** [OpenLAIR/dr-claw](https://github.com/OpenLAIR/dr-claw)
+**Repository:** [OpenLAIR/dr-claw](https://github.com/OpenLAIR/dr-claw)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION，无法识别具体许可证。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17, so the license could not be identified.
 
 ### [PhD Skills: Dataset Curation](https://github.com/fcakyon/phd-skills/tree/HEAD/plugin/skills/dataset-curation)
 
-训练前分析数据集偏差、分布和公平性。面向机器学习数据集，不是一般社会调查的质量评估。
+Before training, it inspects class distribution, label co-occurrence, source diversity, and fairness, and discusses whether stratified sampling or reweighting is feasible. The skill file targets machine-learning data, not the quality of a social survey. It does not rewrite a paper's conclusions. Use it to find class imbalance and spurious correlations. It separates an imbalance that reflects the world from one that could make predictions unfair.
 
-**适用场景：** 机器学习、AI 研究
+**Use:** Bias and fairness checks on an ML dataset
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Machine Learning
+**Tags:** Data · Machine Learning
 
-**Repository：** [fcakyon/phd-skills](https://github.com/fcakyon/phd-skills)
+**Repository:** [fcakyon/phd-skills](https://github.com/fcakyon/phd-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Data Leakage Audit](https://github.com/isshikiayane/research-workflow-skills/tree/HEAD/data-leakage-audit)
 
-审查训练/测试污染、时间/空间泄漏、目标泄漏、预处理泄漏及评估污染。
+Checks whether a machine-learning pipeline keeps its evaluation boundary: identifier overlap across train, validation, and test, temporal or spatial leakage, target leakage, duplicates, and preprocessing that is only legal after the split. The skill file says to read split manifests and feature code first. Finding no obvious problem is not a certificate of no leakage. Use it before an experiment and after a pipeline change.
 
-**适用场景：** 机器学习、预测建模
+**Use:** Auditing train-test and feature leakage
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Leakage
+**Tags:** Data · Leakage
 
-**Repository：** [isshikiayane/research-workflow-skills](https://github.com/isshikiayane/research-workflow-skills)
+**Repository:** [isshikiayane/research-workflow-skills](https://github.com/isshikiayane/research-workflow-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Experiment Log Summarizer](https://github.com/chtc66/academic-skills/tree/HEAD/experiment-log-summarizer)
 
-把机器学习实验日志汇总为结构化中文输出，区分证据与推测并生成阶段摘要。不能补造缺失的实验。
+Turns training logs, evaluation results, hyperparameter changes, and notes into a Chinese experiment record: goal, changes, numeric results, causes explicitly marked as inference, the current best configuration, and a weekly abstract. The skill file forbids filling in missing runs and treating one fluctuation as a stable result. Use it for a lab recap. When a configuration was repeated, it prefers the stable trend over one swing.
 
-**适用场景：** 实验室周报、实验过程管理
+**Use:** Summarizing ML logs in Chinese
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Experiment Log
+**Tags:** Data · Experiment Log
 
-**Repository：** [chtc66/academic-skills](https://github.com/chtc66/academic-skills)
+**Repository:** [chtc66/academic-skills](https://github.com/chtc66/academic-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [PhD Skills: Compare](https://github.com/fcakyon/phd-skills/tree/HEAD/plugin/skills/compare)
 
-比较机器学习实验，要求同 epoch 对齐并区分代理指标与下游目标。需要 WANDB_API_KEY 或本地配置。
+Compares training runs only after aligning them to the same step or epoch, and it separates proxy metrics from the downstream target. The skill file detects Weights & Biases, Neptune, MLflow, TensorBoard, or local result files. Comparing an in-progress run with a baseline's final score is treated as an error. The tracker may need its own key. Use it for ablations and model selection. It can also draft an experiment report, and it blocks comparing an in-progress epoch with a baseline's final score.
 
-**适用场景：** 模型实验比较、消融实验
+**Use:** Same-epoch comparison of ML runs
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Comparison
+**Tags:** Data · Comparison
 
-**Repository：** [fcakyon/phd-skills](https://github.com/fcakyon/phd-skills)
+**Repository:** [fcakyon/phd-skills](https://github.com/fcakyon/phd-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [PhD Skills: Debug](https://github.com/fcakyon/phd-skills/tree/HEAD/plugin/skills/debug)
 
-按进程状态、GPU、磁盘、日志和 checkpoint 五步诊断失败实验。这是实验调试，不是论文语言修改。
+When a machine-learning run fails, it first checks the process, system log, GPU, disk, and checkpoints, then states a cause as a hypothesis and tests it with a small run. The skill file rejects guessing a cause and editing code first. This is engineering diagnosis, not prose editing. Use it for divergence, out-of-memory failures, or a hung process. Process state, GPU memory, and disk space are evidence to collect before any cause is stated.
 
-**适用场景：** AI/ML 实验室
+**Use:** Diagnosing a failed training run
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Debugging
+**Tags:** Data · Debugging
 
-**Repository：** [fcakyon/phd-skills](https://github.com/fcakyon/phd-skills)
+**Repository:** [fcakyon/phd-skills](https://github.com/fcakyon/phd-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [PhD Skills: Reproduce](https://github.com/fcakyon/phd-skills/tree/HEAD/plugin/skills/reproduce)
 
-从 arXiv 论文到可衡量复现实验，处理代码缺失、超参数和私有数据问题。
+Starts from an arXiv or proceedings link and reproduces a machine-learning paper: fetch the paper, look for official code, list missing training scripts and hyperparameters, and, when data are private, say which similar public dataset was substituted. The skill file splits the work into stages and asks for a measurable gap versus the paper's number. The report has to state the environment and what did not match.
 
-**适用场景：** 论文复现、计算机科研
+**Use:** Reproducing an ML paper from a public link
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Reproduction
+**Tags:** Data · Reproduction
 
-**Repository：** [fcakyon/phd-skills](https://github.com/fcakyon/phd-skills)
+**Repository:** [fcakyon/phd-skills](https://github.com/fcakyon/phd-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Prepare Artifacts](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/tree/HEAD/skills/prepare-artifacts)
 
-整理 artifact evaluation 材料、匿名化、徽章分类及 Zenodo/Software Heritage 归档信息。
+Packages code and data as a submittable reproducibility artifact: an artifact README, dependencies and run steps, an anonymized repository for double-blind review, and archive notes for Zenodo and Software Heritage. The skill file checks the package against badge categories, while saying the current year's rules must be re-read. It does not run the experiments or submit them. Use it for artifact tracks at systems, programming-languages, and machine-learning venues.
 
-**适用场景：** 计算机顶会投稿、开放科学
+**Use:** Packaging code for artifact evaluation
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Artifacts
+**Tags:** Data · Artifacts
 
-**Repository：** [ShaishavMaisuria/research-paper-lifecycle-skills](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills)
+**Repository:** [ShaishavMaisuria/research-paper-lifecycle-skills](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills)
 
-**License：** Apache-2.0（GitHub SPDX，2026-12-17）
+**License:** Apache-2.0 (GitHub SPDX, 2026-12-17)
 
 ### [Guided Statistical Analysis](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/statistical-analysis)
 
-选择统计检验、检查假设、计算效应量，并生成 APA 风格结果报告。统计检验的选择需要研究者确认。
+Selects a test for a stated research question and checks assumptions. It covers t-tests, ANOVA, chi-square, correlation, regression, nonparametric tests, and Bayesian analysis, with effect sizes, power, and an APA-style results draft. The skill file says a numeric screen cannot certify the assumptions. The researcher still confirms the variables and the design. Running it needs a scientific Python environment.
 
-**适用场景：** 定量研究、心理/教育/医学与社会科学
+**Use:** Choosing and reporting a statistical test
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Statistics
+**Tags:** Data · Statistics
 
-**Repository：** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
+**Repository:** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Medical Statistical Analysis](https://github.com/Aperivue/medsci-skills/tree/HEAD/skills/analyze-stats)
 
-生成诊断准确度、一致性、生存分析、倾向评分和加权分析的 Python/R 代码。不能上传可识别的健康信息。
+Generates reproducible Python or R for medical analysis and publication tables or figures. The skill file covers baseline tables, diagnostic accuracy, agreement, regression, survival, propensity scores, weighting, and repeated measures. Pooling studies and sample-size calculation belong to other skills. Confirm that identifiable health data are absent before opening a file. Sample-size calculation and pooling across studies are outside this skill.
 
-**适用场景：** 医学统计与临床研究
+**Use:** Medical and clinical statistics on de-identified data
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Medical Statistics
+**Tags:** Data · Medical Statistics
 
-**Repository：** [Aperivue/medsci-skills](https://github.com/Aperivue/medsci-skills)
+**Repository:** [Aperivue/medsci-skills](https://github.com/Aperivue/medsci-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Complex Survey Analysis (Python)](https://github.com/DAAF-Contribution-Community/daaf/tree/HEAD/.claude/skills/svy)
 
-处理复杂抽样调查中的分层、PSU、权重、方差估计与加权 GLM。
+Analyzes complex survey samples with the Python package svy. The skill file requires strata, PSUs, and weights, and it covers Taylor linearization, balanced repeated replication, jackknife, and bootstrap, plus survey-weighted GLMs and domain estimates. It states that ordinary weighted least squares is not a substitute for the sample design. Named examples include public surveys such as NHANES. The license is LGPL-3.0. If the work is in R, use the survey skill in the same repository.
 
-**适用场景：** 抽样调查、公共卫生、社会科学
+**Use:** Design-based analysis of complex surveys in Python
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Survey
+**Tags:** Data · Survey
 
-**Repository：** [DAAF-Contribution-Community/daaf](https://github.com/DAAF-Contribution-Community/daaf)
+**Repository:** [DAAF-Contribution-Community/daaf](https://github.com/DAAF-Contribution-Community/daaf)
 
-**License：** LGPL-3.0（GitHub SPDX，2026-12-17）。再分发义务以许可证原文为准。
+**License:** LGPL-3.0 (GitHub SPDX, 2026-12-17). Redistribution duties follow the license text.
 
 ### [Complex Survey Analysis (R)](https://github.com/DAAF-Contribution-Community/daaf/tree/HEAD/.claude/skills/survey-r)
 
-使用 R survey 包分析复杂抽样数据、加权回归、域估计和重复权重。不适用于没有设计权重的简单随机样本。
+Does the same class of complex-survey analysis in R with the survey package: svydesign specifies the design, then means, totals, proportions, and survey-weighted regression can be estimated, including replicate weights. The skill file says that lm with weights is not survey inference. It is the R counterpart of svy in the same repository; the difference is the language and the function names. Do not use it without design weights. The license is LGPL-3.0. Descriptive estimates include quantiles, and regression can cover ordinal outcomes and Cox models.
 
-**适用场景：** 抽样调查、公共卫生、社会科学
+**Use:** Design-based analysis of complex surveys in R
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Survey
+**Tags:** Data · Survey
 
-**Repository：** [DAAF-Contribution-Community/daaf](https://github.com/DAAF-Contribution-Community/daaf)
+**Repository:** [DAAF-Contribution-Community/daaf](https://github.com/DAAF-Contribution-Community/daaf)
 
-**License：** LGPL-3.0（GitHub SPDX，2026-12-17）。再分发义务以许可证原文为准。
+**License:** LGPL-3.0 (GitHub SPDX, 2026-12-17). Redistribution duties follow the license text.
 
 ### [Fixest](https://github.com/DAAF-Contribution-Community/daaf/tree/HEAD/.claude/skills/fixest)
 
-利用 R fixest 处理高维固定效应、IV、TWFE、Sun-Abraham DID 及稳健标准误。
+Estimates high-dimensional fixed effects in R with fixest, including feols, Poisson and GLM variants, instrumental variables, two-way fixed effects, and Sun-Abraham difference-in-differences. Standard errors can be clustered, heteroskedasticity-robust, or spatial, and etable builds the table. The skill file sends panel random effects to plm and points Python users to pyfixest. Use it for econometric regression; it does not establish the identification argument. The license is LGPL-3.0.
 
-**适用场景：** 经济学、计量经济学
+**Use:** Fixed effects, IV, and difference-in-differences in R
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Data · Econometrics
+**Tags:** Data · Econometrics
 
-**Repository：** [DAAF-Contribution-Community/daaf](https://github.com/DAAF-Contribution-Community/daaf)
+**Repository:** [DAAF-Contribution-Community/daaf](https://github.com/DAAF-Contribution-Community/daaf)
 
-**License：** LGPL-3.0（GitHub SPDX，2026-12-17）。再分发义务以许可证原文为准。
+**License:** LGPL-3.0 (GitHub SPDX, 2026-12-17). Redistribution duties follow the license text.
 
 <a id="06-scientific-visualization"></a>
 
-## 06. 科研图表与可视化
+## 06. Scientific Visualization
 
-论文插图和科研图示，包括 TikZ、Draw.io、Mermaid、Matplotlib，以及生物医学机制图和方法图。
+TikZ, Draw.io, Mermaid, biomedical schematics, and statistical charts. Most deliver editable source or need a local compiler. Planning a figure is not a finished publication graphic.
 
 ### [Academic Figure Drawing (TikZ)](https://github.com/nanoAgentTeam/research-claw/tree/HEAD/config/.skills/figure-drawing)
 
-采用独立 TikZ 编译为 PDF 的流程生成学术图示，要求插入前编译和视觉验证。
+Writes each paper figure as its own TikZ file, compiles it to PDF or PNG, and inserts it with an include-graphics command. The skill file forbids placing a TikZ environment directly in a section. The figure type, such as a taxonomy, architecture, flow, or chart, is chosen first, and a crowded figure is split. A local LaTeX install is required. A successful compile does not mean the science matches the text. The skill file says to split a figure with too many nodes and to check it visually before insertion.
 
-**适用场景：** LaTeX 论文作者
+**Use:** Standalone TikZ figures for LaTeX papers
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · TikZ
+**Tags:** Visualization · TikZ
 
-**Repository：** [nanoAgentTeam/research-claw](https://github.com/nanoAgentTeam/research-claw)
+**Repository:** [nanoAgentTeam/research-claw](https://github.com/nanoAgentTeam/research-claw)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Biomedical Mechanism Figures](https://github.com/yiyanli123/biorender-mechanism-figures-skill/tree/HEAD/biorender-mechanism-figures)
 
-规划生物医学通路图、信号机制图与 graphical abstract，并生成矢量/高分辨率绘图指令。第三方图库（包括 BioRender）的使用条款仍然适用。
+Plans pathway diagrams, signaling mechanisms, and graphical abstracts as readable schematics. The default delivery is an editable SVG assembled from icons, not a flat bitmap. The skill file allows an image-generation prompt only when the user asks for one. The mechanism in the figure still needs a domain check. No license file was detected, and third-party icons remain under their own terms.
 
-**适用场景：** 生物医学、生命科学
+**Use:** Biomedical pathway figures and graphical abstracts
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · Biomedical
+**Tags:** Visualization · Biomedical
 
-**Repository：** [yiyanli123/biorender-mechanism-figures-skill](https://github.com/yiyanli123/biorender-mechanism-figures-skill)
+**Repository:** [yiyanli123/biorender-mechanism-figures-skill](https://github.com/yiyanli123/biorender-mechanism-figures-skill)
 
-**License：** 未确认。2026-12-17 未检测到许可证文件，不表示可以复制、修改或再分发。
+**License:** Not confirmed. No license file was detected on 2026-12-17. That does not permit copying, modification, or redistribution.
 
 ### [CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure)
 
-识别论文研究类型与机制，选择流程图、架构图、比较矩阵、消融矩阵或分类树。
+First identifies a computer-science paper's study type, problem, and method, then chooses a flow, architecture, comparison matrix, ablation matrix, or taxonomy. The skill file forbids a generic input-model-output layout unless the paper actually has that structure. It needs a title, abstract, or method passage as input. The diagram's logic still has to match the text. Use it to plan figures for AI and computer-science papers.
 
-**适用场景：** 计算机论文图示设计
+**Use:** Choosing a figure structure for a CS paper
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · Figures
+**Tags:** Visualization · Figures
 
-**Repository：** [Deepshare-Official/CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure)
+**Repository:** [Deepshare-Official/CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Draw.io Diagrams](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill)
 
-生成可编辑 Draw.io 图表并导出 PNG/SVG/PDF/JPG，覆盖流程图、架构图、ER/UML 和 ML 模型图。需要 draw.io Desktop CLI。
+Produces an editable draw.io file rather than only a flat image. The skill file covers architecture, UML, ER, sequence, BPMN, network, and swimlane diagrams, and it can start from code, SQL, or an API description. The core flow needs Python 3; PNG, SVG, or PDF export needs a local draw.io install. Use it for a paper's method or system diagram, and check labels and edges after export. Graphviz is only an optional layout aid. Image export is what needs draw.io.
 
-**适用场景：** 论文技术路线、系统架构、模型结构
+**Use:** Editable architecture and UML diagrams
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · Draw.io
+**Tags:** Visualization · Draw.io
 
-**Repository：** [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill)
+**Repository:** [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Draw.io Reconstruction](https://github.com/HKUSTDial/Supervisor-Skills/tree/HEAD/others/drawio-reconstruction)
 
-把参考图片中的流程、图表和架构重建为可编辑 Draw.io 文件，优先保持视觉一致。参考图片的版权和改编权需要单独确认。
+Rebuilds an existing flow, architecture, slide, or interface image as a draw.io file. The skill file puts visual fidelity ahead of a rough semantic match: text and structure use native elements, simple icons use SVG, and complex parts keep a cropped transparent PNG. A file that opens is not a finished reconstruction. Copyright in the reference image still needs its own check. The SPDX license is unidentified.
 
-**适用场景：** 已有图示复刻、技术路线图
+**Use:** Rebuilding a reference image as an editable diagram
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · Draw.io
+**Tags:** Visualization · Draw.io
 
-**Repository：** [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills)
+**Repository:** [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION，无法识别具体许可证。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17, so the license could not be identified.
 
 ### [Mermaid Diagram Generator](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/HEAD/skills/mermaid-diagram)
 
-生成并语法校验 Mermaid 流程、时序、类、ER、甘特等图表。
+Generates Mermaid code from a description and checks the syntax, writing files under figures. The skill file lists flows, sequences, classes, states, ER diagrams, and Gantt charts among the types. Mathematical notation has to follow Mermaid's math rules. Renderers can differ. Use it for a research flow or an interaction, not as a substitute for a precisely typeset publication figure. The skill file also includes state diagrams and warns that renderers can disagree.
 
-**适用场景：** 研究流程图、研究设计示意
+**Use:** Mermaid flows, sequences, and ER diagrams
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · Mermaid
+**Tags:** Visualization · Mermaid
 
-**Repository：** [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
+**Repository:** [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [OpenTikZ](https://github.com/opentikz/opentikz/tree/HEAD/skills/using-opentikz)
 
-在 TikZ 图标库和可编辑模板中搜索、修改并验证学术图示。
+Searches the OpenTikZ icon library and editable templates for neural nets, encoders, training pipelines, system blocks, and flowcharts, then copies one into the user's LaTeX project to edit and compile. The skill file says not to modify the library unless the user is contributing to that repository. A local compile is still required. The SPDX license is unidentified. Use it when a paper figure needs editable TikZ source.
 
-**适用场景：** 神经网络结构图、流程图、系统框图
+**Use:** Copying and editing a TikZ template
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · TikZ
+**Tags:** Visualization · TikZ
 
-**Repository：** [opentikz/opentikz](https://github.com/opentikz/opentikz)
+**Repository:** [opentikz/opentikz](https://github.com/opentikz/opentikz)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION，无法识别具体许可证。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17, so the license could not be identified.
 
 ### [PaperBanana](https://github.com/dwzhu-pku/PaperBanana/tree/HEAD/skill)
 
-根据方法文本和图注生成论文级方法图，采用 Retriever/Planner/Stylist/Visualizer/Critic 多阶段流程。需要 OpenRouter API Key。Skill 声明与仓库许可不一致，见 License。
+Builds a method or pipeline figure from a method section and a caption. The skill file describes retrieve, plan, style, visualize, and critique steps, writes a PNG, and can set the aspect ratio and the number of critique rounds. It needs an OpenRouter or Google API key. The skill front matter says MIT-0, while the repository SPDX is Apache-2.0; those notices disagree. The image still has to be checked against the method text. The default canvas is wide, the critique can repeat for several rounds, and the file is a PNG.
 
-**适用场景：** AI/ML 论文方法图、流程图
+**Use:** Method figures that call an image API
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · Method Figure
+**Tags:** Visualization · Method Figure
 
-**Repository：** [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana)
+**Repository:** [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana)
 
-**License：** Apache-2.0（GitHub SPDX，2026-12-17）。候选表记录 Skill 声明为 MIT-0，与仓库许可不一致，未逐文件复核。
+**License:** Apache-2.0 (GitHub SPDX, 2026-12-17). The candidate sheet records a MIT-0 skill notice that conflicts with the repository license.
 
 ### [Scientific Illustration Guide](https://github.com/wentorai/research-plugins/tree/HEAD/skills/tools/diagram/scientific-illustration-guide)
 
-指导绘制 graphical abstract、示意图、研究流程和架构图，兼顾程序化与设计工具路径。
+Guides graphical abstracts, research flows, and system architectures, with both a programmatic path and a design-tool path. The skill file's example uses Python to place components and arrows. It supplies composition and steps, not a finished publication figure. The scientific relationships still need the author's check. Use it to settle the reading order before drawing. The example draws ordinary components and databases as different shapes and exports a PDF.
 
-**适用场景：** 论文插图、科研示意图
+**Use:** Planning a schematic or graphical abstract
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · Illustration
+**Tags:** Visualization · Illustration
 
-**Repository：** [wentorai/research-plugins](https://github.com/wentorai/research-plugins)
+**Repository:** [wentorai/research-plugins](https://github.com/wentorai/research-plugins)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Figures4Papers](https://github.com/ChenLiu-1996/figures4papers/tree/HEAD/scientific-figure-making)
 
-生成适合论文投稿的 Matplotlib 图表，包含柱图、趋势图、散点图、热图和多面板布局。
+Uses Matplotlib for paper, slide, and report figures: bars, trends, scatters, heatmaps, and multi-panel layouts, exported to PDF, SVG, or high resolution in that repository's fonts and palette. The skill file excludes interactive web charts, exploratory-only plots, and Illustrator-first infographics. Keep the plotting code and the data source. The SPDX license is unidentified. It is not for 3D plots, maps, or infographics whose main tool is a design application.
 
-**适用场景：** AI 会议和期刊绘图
+**Use:** Publication Matplotlib figures
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Visualization · Matplotlib
+**Tags:** Visualization · Matplotlib
 
-**Repository：** [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers)
+**Repository:** [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION，无法识别具体许可证。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17, so the license could not be identified.
 
 <a id="07-academic-writing"></a>
 
-## 07. 学术论文写作
+## 07. Academic Writing
 
-面向具体写作任务的独立技能：CCF 会议论文、经济学论文，以及按目标期刊调整表达。覆盖多种体裁的写作套件见第 11 类。
+Writing skills aimed at CCF conferences, economics papers, and a target journal's style. They constrain argument and evidence. They do not take responsibility for the result.
 
 ### [CCF Paper Writer](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-paper-writer)
 
-规划、起草、修改并适配 CCF 会议论文，同时保持作者原有研究边界和证据。会议模板以当年官方指南为准。
+Drafts, revises, and compresses CCF conference prose, and can adapt it for slides. The skill file requires keeping the supplied problem, mechanism, setting, measurements, citation keys, and conclusion unless a change to the research is authorized. Review comments and rebuttals belong to other skills in the same repository. The conference template follows that year's official guide. Use it for the prose of a computer-science conference paper.
 
-**适用场景：** 计算机学科论文写作
+**Use:** Drafting and revising CCF conference papers
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Writing · Conference Paper
+**Tags:** Writing · Conference Paper
 
-**Repository：** [mikubaka88/CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills)
+**Repository:** [mikubaka88/CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Econ Writing Skill](https://github.com/hanlulong/econ-writing-skill/tree/HEAD/skills/econ-write)
 
-把 50 多份经济学写作指南转化为可执行规则，辅助经济学论文起草和修改。规则来自经济学写作指南，不宜当成通用写作规范。
+Rewrites economics papers using a set of economics writing guides. It covers applied empirical, theory, structural, and mixed papers, including abstracts, introductions, results, and literature reviews. The skill file says to preserve the author's meaning and contribution, and it writes for economics PhD readers outside the subfield. It also mentions LaTeX and referee responses, but the rules come from economics and are not a general writing standard.
 
-**适用场景：** 经济学、计量经济学论文
+**Use:** Economics papers, not general academic style
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Writing · Economics
+**Tags:** Writing · Economics
 
-**Repository：** [hanlulong/econ-writing-skill](https://github.com/hanlulong/econ-writing-skill)
+**Repository:** [hanlulong/econ-writing-skill](https://github.com/hanlulong/econ-writing-skill)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Journal Adapt Writing Skill](https://github.com/wantongc/journal-adapt-writing-skill/tree/HEAD/skill)
 
-参考目标期刊语料分析其写作惯例，并逐节调整论文表达。不应改动研究主张、数据和结论。
+Observes writing habits in a target journal or field corpus, then revises the manuscript section by section. The skill file has two phases, building a temporary style and applying it, and it forbids new facts, data, or citations and any change to equations, numbers, or citation keys. Corpus papers must not be paraphrased into new claims. Use it to adjust expression before submission, not to change the result.
 
-**适用场景：** 期刊投稿前语言和风格调整
+**Use:** Section-level revision toward a target journal
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Writing · Journal
+**Tags:** Writing · Journal
 
-**Repository：** [wantongc/journal-adapt-writing-skill](https://github.com/wantongc/journal-adapt-writing-skill)
+**Repository:** [wantongc/journal-adapt-writing-skill](https://github.com/wantongc/journal-adapt-writing-skill)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 <a id="08-academic-editing"></a>
 
-## 08. 学术编辑与语言优化
+## 08. Academic Editing
 
-独立列出的英文学术文体项目。中文润色、翻译和回复信主要出现在第 11 类套件中；候选摘要没有单独写明这些能力的，不在这里另造条目。
+This category currently has one English style skill based on a public-paper corpus. Chinese polishing and reviewer responses stay with the suites, without invented entries.
 
 ### [academic-writing-skill（509 篇论文语料）](https://github.com/felixschrimpff/academic-writing-skill)
 
-基于公开学术论文语料总结科研写作风格，辅助减少模板化表达和提升学术文体。论文语料没有纳入本仓库。这个项目用于学术表达，不是用来规避文本检测。
+Revises a report, paper section, thesis chapter, or technical report toward habits measured on 509 open-access articles, so the prose is closer to a published paper than to an assistant draft. The skill file infers one of six field families from the material and then loads the matching rules. The corpus is not in ScholarKit, and its copyright is separate. This page does not describe the skill as a way to evade text detectors. The repository license is MIT.
 
-**适用场景：** 英文学术写作、科研表达
+**Use:** English scientific prose based on a measured corpus
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Editing · Academic Style
+**Tags:** Editing · Academic Style
 
-**Repository：** [felixschrimpff/academic-writing-skill](https://github.com/felixschrimpff/academic-writing-skill)
+**Repository:** [felixschrimpff/academic-writing-skill](https://github.com/felixschrimpff/academic-writing-skill)
 
-**License：** MIT（GitHub SPDX，2026-12-17）。论文语料的版权另计，本仓库未收录语料。
+**License:** MIT (GitHub SPDX, 2026-12-17). Copyright in the paper corpus is separate, and the corpus is not included here.
 
 <a id="09-paper-review"></a>
 
-## 09. 论文审查与投稿
+## 09. Paper Review
 
-引用核验，以及会议海报这种投稿辅助。同行评审和审稿回复没有单独的已核对技能，相关套件在第 11 类。
+Citation checking and conference-poster production. A valid citation does not prove the interpretation. A poster is submission material, not peer review or a rebuttal.
 
 ### [claimcite](https://github.com/wasabihu/claimcite/tree/HEAD/skills/claimcite)
 
-核验 DOI、PMID、arXiv ID、撤稿状态、BibTeX/LaTeX 引用和逐字引文。能核对书目和引文，不能证明作者对文献的解释正确。
+Checks DOIs, PMIDs, and arXiv IDs in a draft, whether a citation matches the adjacent title and year, retraction status, and bibliography entries that are not linked. The skill file offers a command-line tool that does not need an API key, with an optional MCP server. It can find missing or retracted items. It cannot prove that the author's reading of a source is right. Use it to audit citations before submission. It can also flag bibliography entries at the end of a draft that have no identifier.
 
-**适用场景：** 论文引用审校、参考文献核验
+**Use:** Citation, identifier, and retraction checks
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Review · Citation
+**Tags:** Review · Citation
 
-**Repository：** [wasabihu/claimcite](https://github.com/wasabihu/claimcite)
+**Repository:** [wasabihu/claimcite](https://github.com/wasabihu/claimcite)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [Conference Poster Builder](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/pptx-posters)
 
-把作者确认的研究内容制作成可编辑学术海报，检查尺寸、印刷、无障碍和资源来源。数据、图表、作者顺序和海报尺寸需要作者确认。
+Builds a one-slide, macro-free PowerPoint poster from local content and assets the author has already approved, and it checks size, print, accessibility, and asset provenance. The skill file takes a local JSON manifest, with no image service and no network. It stops rather than guesses when authors, funding, figure licenses, or the conference size are missing. The result is a poster file, not a peer review. Local checks do not replace the author's visual check of printing and accessibility.
 
-**适用场景：** 学术会议 Poster 制作
+**Use:** Editable conference posters in PowerPoint
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Review · Poster
+**Tags:** Review · Poster
 
-**Repository：** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
+**Repository:** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 <a id="10-thesis-and-formatting"></a>
 
-## 10. 学位论文与论文排版
+## 10. Thesis and Formatting
 
-参考文献格式、中文 DOCX，以及中文学位论文 LaTeX。学校和期刊模板以当年官方文件为准。
+Reference formatting, Chinese Word files, and Chinese theses in LaTeX. They need the stated API or typesetting program. School and journal templates follow the current official rules.
 
 ### [Qinyan Citation](https://github.com/LeonChaoX/qinyan-academic-skills/tree/HEAD/skills/%E6%B2%81%E8%A8%80%E5%AD%A6%E6%9C%AFskills/qinyan-citation)
 
-通过学术检索 API 生成 GB/T 7714、IEEE、APA、MLA、Chicago、Harvard、Vancouver 等格式引用。需要 QINYAN_API_KEY，生成后的文献信息要人工核对。
+Searches through the Qinyan academic API, then formats references in GB/T 7714, IEEE, APA, MLA, Chicago, or Harvard. The skill file chooses Wanfang, Google Scholar, PubMed, or arXiv according to language and field. Missing volume, issue, pages, or DOI must stay blank; they must not be invented. It needs QINYAN_API_KEY. Use it to format citations in a Chinese or English manuscript, then check them by hand. Chinese queries prefer Wanfang, English queries Google Scholar, medical queries PubMed, and computing queries arXiv.
 
-**适用场景：** 中文和英文论文作者
+**Use:** Formatted references that require an API key
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Formatting · Citation
+**Tags:** Formatting · Citation
 
-**Repository：** [LeonChaoX/qinyan-academic-skills](https://github.com/LeonChaoX/qinyan-academic-skills)
+**Repository:** [LeonChaoX/qinyan-academic-skills](https://github.com/LeonChaoX/qinyan-academic-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** MIT (GitHub SPDX, 2026-12-17)
 
 ### [DOCX Skill for Chinese Papers](https://github.com/gostyan/docx-skill-4-cn-paper/tree/HEAD/docx-editor-cn)
 
-按中文学术论文习惯创建和编辑 DOCX，包含三线表、公式等排版能力。需要放在具体学校模板里测试。
+Creates and edits Chinese academic Word files, including three-line tables and equation blocks inserted from formula text, and it can read tracked changes and comments. The skill file unpacks the DOCX, calls pandoc, and can use LibreOffice for conversion. The front matter says the license is proprietary, while the repository SPDX on 2026-12-17 was MIT; those notices disagree, and LICENSE.txt governs. Pagination and the table of contents still need a test in the school template. Legacy doc files have to be converted first. Three-line tables and equations are inserted into the unpacked XML.
 
-**适用场景：** 中文毕业论文、开题报告和学术文档
+**Use:** Chinese DOCX files, three-line tables, and equations
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Formatting · DOCX
+**Tags:** Formatting · DOCX
 
-**Repository：** [gostyan/docx-skill-4-cn-paper](https://github.com/gostyan/docx-skill-4-cn-paper)
+**Repository:** [gostyan/docx-skill-4-cn-paper](https://github.com/gostyan/docx-skill-4-cn-paper)
 
-**License：** MIT（GitHub SPDX，2026-12-17）
+**License:** Repository SPDX was MIT on 2026-12-17. The skill front matter says Proprietary. LICENSE.txt governs.
 
 ### [LaTeX Thesis (Chinese)](https://github.com/bahayonghang/academic-writing-skills/tree/HEAD/academic-writing-skills/latex-thesis-zh)
 
-辅助中文学位论文 LaTeX 编译诊断、GB/T 7714 参考文献、结构检查和盲审匿名化。各校学位论文格式不同，不能当成统一模板。
+Works on an existing Chinese thesis in LaTeX: XeLaTeX or LuaLaTeX build errors, GB/T 7714, broken equations, chapter structure, and removal of personal data for blind review. The skill file also covers a ledger and point-by-point replies to thesis examiner reports. It does not cover journal rebuttals or defense slides. School rules differ, and examples in the skill are not a universal template. The SPDX license is unidentified.
 
-**适用场景：** 中文硕博学位论文
+**Use:** Chinese master's and doctoral theses already in LaTeX
 
-**类型：** 独立 Skill
+**Type:** Individual skill
 
-**Tags：** Formatting · LaTeX
+**Tags:** Formatting · LaTeX
 
-**Repository：** [bahayonghang/academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills)
+**Repository:** [bahayonghang/academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION，无法识别具体许可证。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17, so the license could not be identified.
 
 <a id="11-research-collections"></a>
 
-## 11. 综合套件与索引
+## 11. Research Collections
 
-多技能套件和资源索引。索引负责发现项目，套件负责容纳多项技能。两者都不是一个可以单独完成某项科研任务的技能。
+Multi-skill suites, static indexes, and a daily discovery ranking. They help browsing. An index does not run a research task, and a repository's own count was not audited here.
 
 ### [awesome-research-skills（156 项索引）](https://github.com/neverbiasu/awesome-research-skills)
 
-按单项 SKILL.md 目录整理科研 Agent Skills，覆盖构思、综述、设计、实验、统计、图表、写作与审稿。CC0 只覆盖索引仓库，不覆盖被收录项目。
+This is a stage-by-stage index, not a skill that runs a research task. The repository home page currently says it lists 158 directories, each one SKILL.md, and records the license, the latest commit, and whether network access or credentials are required. CC0-1.0 covers the index only, not the listed projects. The page also says some entries were walked through by hand; this catalog does not repeat that audit. Use it to discover skills by stage.
 
-**适用场景：** 网站内容发现、持续同步
+**Use:** Discovering research skills from a checked index
 
-**类型：** 资源索引
+**Type:** Resource index
 
-**Tags：** Index · Research Skills
+**Tags:** Index · Research Skills
 
-**Repository：** [neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills)
+**Repository:** [neverbiasu/awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills)
 
-**License：** CC0-1.0（GitHub SPDX，2026-12-17）。只覆盖该索引仓库，不覆盖被收录项目。
+**License:** CC0-1.0 (GitHub SPDX, 2026-12-17). This covers the index repository only, not the projects it lists.
 
 ### [awesome-academic-skills（43 项目录）](https://github.com/cosen1024/awesome-academic-skills)
 
-按明确 Skill 入口、来源可核验、安装信息等标准整理公共学术研究 Agent Skills。被收录不等于已经完成运行测试或质量保证。
+This is a machine-readable index of academic skills, not one skill. The repository says it currently keeps 43 high-confidence entries across 13 stages from topic selection to reviewer response, and that each entry must point to a SKILL.md or a suite. It says verification means checking the public entry and install notes, not running the skill, and it is not a quality guarantee. MIT covers the index repository, not the listed projects.
 
-**适用场景：** 严选入库、补全验证字段
+**Use:** A smaller index with a checkable skill entry
 
-**类型：** 资源索引
+**Type:** Resource index
 
-**Tags：** Index · Academic Skills
+**Tags:** Index · Academic Skills
 
-**Repository：** [cosen1024/awesome-academic-skills](https://github.com/cosen1024/awesome-academic-skills)
+**Repository:** [cosen1024/awesome-academic-skills](https://github.com/cosen1024/awesome-academic-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）。只覆盖该索引仓库，不覆盖被收录项目。
+**License:** MIT (GitHub SPDX, 2026-12-17). This covers the index repository only, not the projects it lists.
 
 ### [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-大型科研 Skills 套件，覆盖科学构思、假设、研究设计、文献、统计、图表、跨学科数据库与计算工具。Hypothesis Generation、Scientific Brainstorming、Experimental Design、Guided Statistical Analysis 和 Conference Poster Builder 已按任务分别列入前面的分类。其余子技能没有在这里展开。
+This is a large multi-discipline suite. The repository introduction shows about 177 skills and mentions many subject databases and scientific software packages. Hypothesis generation, scientific brainstorming, experimental design, statistical analysis, and the conference poster are described above from their own skill files. The other skills were not opened one by one, so the headline count is not a verified capability list. The repository license is MIT; a subdirectory may differ.
 
-**适用场景：** 理工医农多学科科研
+**Use:** A large scientific suite; only five skills are described above
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Scientific Skills
+**Tags:** Suite · Scientific Skills
 
-**Repository：** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
+**Repository:** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）。这是仓库级许可，子技能未逐项复核。
+**License:** MIT (GitHub SPDX, 2026-12-17). Repository-level license; child skills were not each rechecked.
 
 ### [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
 
-贯穿研究、论文撰写、审稿、回复与最终稿；含多种论文和评审模式。许可证为 CC BY-NC 4.0。本页只提供链接，不转载内容。
+The repository presents a suite from research through publication, with modes for paper structure, writing, review, response, and the final manuscript, and it displays a DOI. The license is CC BY-NC 4.0: the LICENSE text was read, while GitHub SPDX remains NOASSERTION. The non-commercial term does not allow repackaging the content. This page only links to it. Install steps and whether a module fits a field follow the upstream repository. The home page says the researcher keeps the decisions, and install steps follow that repository.
 
-**适用场景：** 科研团队、论文写作与评审
+**Use:** A non-commercial suite for writing and review
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Writing and Review
+**Tags:** Suite · Writing and Review
 
-**Repository：** [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
+**Repository:** [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
 
-**License：** CC BY-NC 4.0。2026-12-17 已阅读 LICENSE 正文；GitHub SPDX 为 NOASSERTION。仅链接，不转载。
+**License:** CC BY-NC 4.0. The LICENSE text was read on 2026-12-17; GitHub SPDX is NOASSERTION. Linked only, not redistributed.
 
 ### [nature-skills](https://github.com/Yuan1z0825/nature-skills)
 
-包括论文阅读、Nature 风格写作润色、引用、评审、回复信和图表等技能。仓库级许可证为 Apache-2.0。子技能没有逐项打开复核。
+The repository introduction covers reading, writing, polishing, figures, citation, review, and response letters. Its badge says about twenty-four skills and highlights polishing and scientific figures. Those skills were not opened one by one, so this note repeats the repository introduction and does not treat each skill as checked. The repository license is Apache-2.0. Client-specific install steps are in the upstream repository. The skill count on the home-page badge is not a count this page verified skill by skill.
 
-**适用场景：** 高水平期刊作者、科研团队
+**Use:** A suite whose child skills were not each rechecked
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Writing and Review
+**Tags:** Suite · Writing and Review
 
-**Repository：** [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills)
+**Repository:** [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills)
 
-**License：** Apache-2.0（仓库 LICENSE，2026-12-17）。子技能未逐项复核。
+**License:** Apache-2.0 at repository level (LICENSE, 2026-12-17). Child skills were not each rechecked.
 
 ### [academic-researcher](https://github.com/SiluPanda/academic-researcher)
 
-支持学术论文写作、引用、系统综述、来源核验、PRISMA、LaTeX 与质量检查。
+The repository entry is one skill file covering conference or journal papers, literature reviews, and theses, using IMRaD, IEEE citations first and APA second, with LaTeX output. The file forbids citing a paper whose title, authors, venue, and DOI were not checked, and it requires preprints to be distinguished from peer-reviewed work. This page saw that one file and does not split it into separately executed skills. The repository SPDX is MIT. The skill file makes a source log and BibTeX the basis for citations and forbids sources that were not located.
 
-**适用场景：** 多类型研究人员
+**Use:** Papers, reviews, and theses from one skill file
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Academic Writing
+**Tags:** Suite · Academic Writing
 
-**Repository：** [SiluPanda/academic-researcher](https://github.com/SiluPanda/academic-researcher)
+**Repository:** [SiluPanda/academic-researcher](https://github.com/SiluPanda/academic-researcher)
 
-**License：** MIT（GitHub SPDX，2026-12-17）。这是仓库级许可，子技能未逐项复核。
+**License:** MIT (GitHub SPDX, 2026-12-17). Repository-level license; child skills were not each rechecked.
 
 ### [academic-writer-skills](https://github.com/muhammad1438/academic-writer-skills)
 
-提供 27 项细分学术写作技能，覆盖摘要、学术语言、论证、引文格式和语法风格检查。候选表当时把许可证标为未核实；2026-12-17 的 GitHub SPDX 为 MIT，只代表仓库级许可。
+The repository README lists twenty-seven writing skills, including abstracts, academic language, argument, citation format, grammar, literature review, and AI-use disclosure, and it names Claude Code, Gemini CLI, and Cursor. That count is the repository's own list; the skills were not opened one by one. The SPDX license is MIT at repository level. Use it as a map of English writing tasks, not as evidence that each skill was tested. The table names roles such as abstracts, argument, citation format, and grammar. This page checked that list, not each file.
 
-**适用场景：** 论文写作与英文润色
+**Use:** A 27-skill writing suite listed by its README
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Academic Writing
+**Tags:** Suite · Academic Writing
 
-**Repository：** [muhammad1438/academic-writer-skills](https://github.com/muhammad1438/academic-writer-skills)
+**Repository:** [muhammad1438/academic-writer-skills](https://github.com/muhammad1438/academic-writer-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）。这是仓库级许可，子技能未逐项复核。
+**License:** MIT (GitHub SPDX, 2026-12-17). Repository-level license; child skills were not each rechecked.
 
 ### [thesis-skills](https://github.com/xiaou61/thesis-skills)
 
-面向中文学位论文工作流，涉及规划、章节、图示和论文辅助等任务。2026-12-17 未检测到许可证文件。
+Targets an undergraduate system-design thesis that already has a program, database, or API evidence. The skill file starts from the school template and the project facts, then drafts chapters, Visio figures, and three-line tables, and a script checks the final DOCX for length and structure. It is not for free writing without those materials. No license file was detected. Length and format follow that year's school template. Completion depends on the script check of the current DOCX, not on an earlier draft.
 
-**适用场景：** 本科/硕士毕业论文
+**Use:** Undergraduate system-design theses with project evidence
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Thesis
+**Tags:** Suite · Thesis
 
-**Repository：** [xiaou61/thesis-skills](https://github.com/xiaou61/thesis-skills)
+**Repository:** [xiaou61/thesis-skills](https://github.com/xiaou61/thesis-skills)
 
-**License：** 未确认。2026-12-17 未检测到许可证文件，不表示可以复制、修改或再分发。
+**License:** Not confirmed. No license file was detected on 2026-12-17. That does not permit copying, modification, or redistribution.
 
 ### [academic-paper-skill / PaperCraft](https://github.com/kioiskio/academic-paper-skill)
 
-面向 SCI 和中文学位论文，覆盖开题、综述、IMRaD、引文完整性及学术规范约束。候选备注指出安装指向需要与实际维护仓库核对。
+The skill file lists seven modules: question framing, systematic search, methods, IMRaD writing, APA 7, IEEE and GB/T 7714, cover letters, point-by-point revision, dissertation structure, and defense slides. It names both English SCI papers and Chinese theses, and it sets an integrity stop against fabricated citations or data. This note follows that overview and does not claim each module was run. The repository SPDX is MIT. The file says modules load only when needed, and it names clients such as Cursor, Claude Code, and Codex. It stops when evidence is missing rather than inventing it.
 
-**适用场景：** 科研入门、硕博论文
+**Use:** A multi-module paper workflow described in one skill file
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Academic Writing
+**Tags:** Suite · Academic Writing
 
-**Repository：** [kioiskio/academic-paper-skill](https://github.com/kioiskio/academic-paper-skill)
+**Repository:** [kioiskio/academic-paper-skill](https://github.com/kioiskio/academic-paper-skill)
 
-**License：** MIT（GitHub SPDX，2026-12-17）。这是仓库级许可，子技能未逐项复核。
+**License:** MIT (GitHub SPDX, 2026-12-17). Repository-level license; child skills were not each rechecked.
 
 ### [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)
 
-仓库宣称 280+ 科研 Skills，涉及假设、文献综述、实验、数据分析、引用和同行评审。280 余项是仓库自述，本次没有逐项审计。
+The repository describes itself as more than 280 skills, from questions, literature, hypotheses, experiments, and analysis through writing, citation checks, and peer review, and it names AI, biology, chemistry, medicine, and physics. That number is the introduction's count. It was not audited item by item and is not evidence of quality. The LICENSE file begins with MIT, while GitHub SPDX on the same day is NOASSERTION. Third-party subdirectories follow their own notices. The repository shows an install command. This page did not run it or sample individual skill entries.
 
-**适用场景：** 跨学科科研、Agent 应用
+**Use:** A self-described suite of 280-plus skills, not audited here
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Research Skills
+**Tags:** Suite · Research Skills
 
-**Repository：** [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)
+**Repository:** [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)
 
-**License：** LICENSE 文件开头为 MIT（2026-12-17 已读）；同日 GitHub SPDX 为 NOASSERTION。
+**License:** The LICENSE file begins with MIT (read on 2026-12-17). GitHub SPDX on the same day is NOASSERTION.
 
 ### [open-scholar-skill](https://github.com/joshzyj/open-scholar-skill)
 
-文献综述、系统检索和定性研究分析，含引用扩展、编码手册和分析输出。部分流程需要凭证、Hook 或本地初始化。
+The repository introduction aims at social-science journal writing, from literature synthesis and the research question to a submittable manuscript, including qualitative coding and a data-safety hook. The README says academic, educational, and non-commercial research use is allowed, and that commercial use needs separate permission; GitHub SPDX is NOASSERTION. Some commands need an init hook or credentials. The individual skills were not run for this page. The home page asks users to cite a named paper. The home page also asks users to disclose which research steps involved the tool.
 
-**适用场景：** 系统综述、定性研究
+**Use:** A social-science suite with a non-commercial use notice
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Review
+**Tags:** Suite · Review
 
-**Repository：** [joshzyj/open-scholar-skill](https://github.com/joshzyj/open-scholar-skill)
+**Repository:** [joshzyj/open-scholar-skill](https://github.com/joshzyj/open-scholar-skill)
 
-**License：** 未确认。2026-12-17 GitHub SPDX 为 NOASSERTION，无法识别具体许可证。
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17. The README allows academic and non-commercial research and says commercial use needs separate permission.
 
 ### [Research Paper Writing Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills)
 
-面向研究论文撰写的独立 Skill 集合。候选摘要没有列出具体技能，这里也不补充未核对的能力。
+The repository currently offers one writing package, organized from Peng Sida's public research notes into reusable steps. It covers drafting or rewriting the abstract, introduction, method, experiments, and conclusion, plus paragraph logic, claim-evidence alignment, and a pre-submission self-review. It is not a set of separately audited skills. The repository SPDX is MIT. Read the credited source notes as well. Section guides live in the repository's references directory. This page did not copy those notes.
 
-**适用场景：** 英文论文作者
+**Use:** Paper-section writing adapted from public notes
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Paper Writing
+**Tags:** Suite · Paper Writing
 
-**Repository：** [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills)
+**Repository:** [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）。这是仓库级许可，子技能未逐项复核。
+**License:** MIT (GitHub SPDX, 2026-12-17). Repository-level license; child skills were not each rechecked.
 
 ### [claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer)
 
-专门面向科学论文写作和学术表达的工作流。与 K-Dense 的 scientific-agent-skills 不是同一个仓库。两者内容是否各自维护，本次没有再核对。
+This is a different repository from scientific-agent-skills. The home page presents it as a research and writing tool that can generate papers, reports, posters, grant proposals, and literature reviews, and it mentions real-time literature search. Those capabilities are the repository's description; search quality and finished documents were not checked item by item. The PyPI package is scientific-writer. The README marks the license as MIT. It does not include the five K-Dense skills listed separately above. Literature search and document quality are claims in the repository introduction. This page did not verify them separately.
 
-**适用场景：** 科研论文作者
+**Use:** A separate K-Dense writing package
 
-**类型：** 多 Skill 套件
+**Type:** Multi-skill suite
 
-**Tags：** Suite · Scientific Writing
+**Tags:** Suite · Scientific Writing
 
-**Repository：** [K-Dense-AI/claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer)
+**Repository:** [K-Dense-AI/claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer)
 
-**License：** MIT（GitHub SPDX，2026-12-17）。这是仓库级许可，子技能未逐项复核。
+**License:** MIT (GitHub SPDX, 2026-12-17). Repository-level license; child skills were not each rechecked.
 
 ### [awesome-academic-research-skills 动态排名](https://github.com/kael-odin/awesome-academic-research-skills)
 
-定期按 GitHub 信号更新科研 Skills 热度榜单，可用作新仓库发现渠道。GitHub 热度只用于发现项目，不能代替质量判断。
+This is a daily discovery ranking, not a skill that performs research. The repository says it filters GitHub projects with both a skill signal and an academic signal, ranks them by recent star changes, and publishes a web page, JSON, and CSV. Badges show that day's repository count and a minimum star count; those numbers are for discovery. Stars are not evidence of quality or scholarly reliability. MIT covers the index only, not the ranked projects.
 
-**适用场景：** 监控新项目和活跃度
+**Use:** Watching newly active repositories, not judging quality
 
-**类型：** 资源索引
+**Type:** Resource index
 
-**Tags：** Index · Discovery
+**Tags:** Index · Discovery
 
-**Repository：** [kael-odin/awesome-academic-research-skills](https://github.com/kael-odin/awesome-academic-research-skills)
+**Repository:** [kael-odin/awesome-academic-research-skills](https://github.com/kael-odin/awesome-academic-research-skills)
 
-**License：** MIT（GitHub SPDX，2026-12-17）。只覆盖该索引仓库，不覆盖被收录项目。
+**License:** MIT (GitHub SPDX, 2026-12-17). This covers the index repository only, not the projects it lists.
 
 ### [awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills)
 
-资源索引表中的另一份学术 Skills 目录，与 cosen1024/awesome-academic-skills 不是同一个仓库。
+This is another bilingual index arranged by the research lifecycle. It is not the same repository as cosen1024/awesome-academic-skills. The home-page badges state a skill count and a category count, and entries note a license and whether network access or hooks are required. CC0-1.0 covers this index only. The badge counts are that repository's labels; this page did not recheck every entry. Use it to browse by stage. The index itself is not a research skill.
 
-**适用场景：** 浏览另一份学术 Skills 目录
+**Use:** Browsing a second academic-skills index
 
-**类型：** 资源索引
+**Type:** Resource index
 
-**Tags：** Index · Academic Skills
+**Tags:** Index · Academic Skills
 
-**Repository：** [O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills)
+**Repository:** [O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills)
 
-**License：** CC0-1.0（GitHub SPDX，2026-12-17）。只覆盖该索引仓库，不覆盖被收录项目。
+**License:** CC0-1.0 (GitHub SPDX, 2026-12-17). This covers the index repository only, not the projects it lists.
 
 
 <a id="how-to-choose"></a>
 
-## 如何选择 Skill
+## How to Choose a Skill
 
-- 文献检索：优先看项目是否写明学术数据库、检索接口或具体信息源。
-- 文献综述：看它是否保留证据来源，以及能否比较不同研究，而不是只生成一段摘要。
-- 数据分析：确认输入格式、依赖的软件和它实际使用的统计或实验方法。
-- 学术写作：看它是否针对论文结构、学科或目标期刊，而不是一条通用写作指令。
-- 论文格式：确认它是否支持目标期刊或学校的模板。学校和期刊规则以当年官方文件为准。
+- Literature search: prefer a project that names a database, a search API, or a concrete source, and check whether login or a key is required.
+- Literature review: look for source tracking and comparison across studies, not only a generated abstract.
+- Data analysis: confirm the input format, the real dependencies, and the statistical or experimental method.
+- Academic writing: see whether the skill is built for a paper structure, a discipline, or a target journal.
+- Formatting: confirm support for the journal or university template you need. Current official rules win over an example in the skill.
 
-不同项目的能力和维护状态差别很大。安装前请阅读原始仓库的文档、依赖和许可证。
+Quality and maintenance differ. Read the upstream documentation before installing anything.
 
 <a id="contribution"></a>
 
 ## Contribution
 
-如果发现与科研、论文、研究分析或学术写作直接相关的 Skill，可以提交：
+To suggest a skill that is directly about research, papers, analysis, or academic writing, include:
 
-- 项目名称
-- GitHub 地址
-- 功能简介，并说明依据的是仓库文档的哪一部分
-- 建议分类（本页 01–11 类）
-- 许可证，以及它写在哪个文件里
+- Project name
+- GitHub URL
+- A short description, with the upstream document it comes from
+- A category from sections 01–11
+- The license, and the file that states it
 
-请不要提交与学术研究无关的通用工具。索引请标明它是索引，不要把它写成一个可执行技能。
+General-purpose tools that are not about research do not belong here. Mark an index as an index. Do not describe it as a skill that performs a task.
 
-提交方式见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+See [CONTRIBUTING.en-US.md](CONTRIBUTING.en-US.md).
 
 <a id="license"></a>
 
-## 许可与声明
+## License and Disclaimer
 
-收录项目的著作权归原作者和原仓库所有。功能、许可证、使用限制和维护状态以原始仓库为准。ScholarKit 不代表这些项目的官方团队。
+Third-party work listed here remains with its authors and repositories. Function, license, limits, and maintenance follow the upstream project. ScholarKit does not represent those teams.
 
-没有写明许可证的项目，不能默认允许复制、修改或再分发。条目中的 SPDX 标识来自 2026-12-17 的 GitHub API，只表示当时检测到的仓库级许可。`Imbad0202/academic-research-skills` 为 CC BY-NC 4.0，本仓库只放链接。本仓库根目录尚未选择许可证，详见 [LICENSING.md](LICENSING.md)。
+A missing license is not permission to copy, modify, or redistribute. SPDX labels come from the GitHub API on 2026-12-17 and describe the repository license detected that day. Where a skill front matter conflicts with the repository license, the entry states the conflict. `Imbad0202/academic-research-skills` is CC BY-NC 4.0 and is linked only. This repository has not chosen a root license. See [LICENSING.md](LICENSING.md).
 
-本仓库里的 `skills/` 和 `prompts/` 是本地整理的流程说明和写作指令，不是上面的第三方项目，也没有把第三方仓库复制进来。
-
+The local notes in `skills/` and the writing prompts in `prompts/` are not the third-party projects above.

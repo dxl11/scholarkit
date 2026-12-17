@@ -6,20 +6,18 @@
 
 <p align="center">Academic Research Skills Collection</p>
 
-<p align="center">A curated directory of research and academic-writing skills.</p>
-
 <p align="center">
-  A curated collection of open-source and community-developed GitHub Skills for academic research, scientific writing, literature discovery, data analysis, and scholarly publishing.
+  A curated collection of GitHub-based Skills for academic research, scientific writing, literature discovery, research methodology, data analysis, and scholarly publishing.
 </p>
 
 <p align="center">
-  Selected GitHub skills for choosing a topic, searching and reviewing literature, designing studies, analyzing data, writing papers, editing scholarly prose, and preparing a submission.
-</p>
-
-<p align="center">
-  <img alt="69 catalog records" src="https://img.shields.io/badge/catalog-69%20records-159B8D?style=flat-square" />
-  <img alt="Chinese and English" src="https://img.shields.io/badge/languages-zh%20%7C%20en-173B37?style=flat-square" />
-  <a href="LICENSING.md"><img alt="Root license not selected" src="https://img.shields.io/badge/license-not%20selected-72807B?style=flat-square" /></a>
+  70 Catalog Entries
+  &nbsp;·&nbsp;
+  11 Research Categories
+  &nbsp;·&nbsp;
+  Bilingual Documentation
+  &nbsp;·&nbsp;
+  <a href="LICENSING.md">Root License Not Yet Selected</a>
 </p>
 
 <p align="center">
@@ -40,53 +38,51 @@
 
 ## About ScholarKit
 
-ScholarKit collects GitHub skills for academic research and scholarly writing.
+ScholarKit collects, organizes, and presents GitHub skills for academic research and scholarly writing.
 
-Researchers now use agent skills for literature work, study design, data handling, drafting, and revision. The projects live in separate repositories, so it takes time to see which one fits a task.
+Those projects sit in separate repositories. Graduate students, researchers, and developers need a way to see which one fits topic selection, search, review, design, analysis, writing, or submission.
 
-This directory sorts them by research task. Graduate students, researchers, and developers can browse the short notes here, then open the original repository.
+This repository sorts them by research task and links to the original project. Behavior, install steps, dependencies, and license terms come from that project. ScholarKit does not run the skills and does not speak for their authors.
 
-ScholarKit catalogs, classifies, and describes third-party skills. Behavior, install steps, and license terms come from the upstream project. ScholarKit does not speak for those projects, and it does not run them.
-
-The entries come from 69 candidate records gathered on 2026-12-16 and 2026-12-17, plus one extra index from the resource sheet. Those 69 records are not 69 standalone skills. Indexes and suites are in section 11. Field-level notes are in [references/skill-sources/catalog.md](references/skill-sources/catalog.md).
+The catalog shows 70 entries: 69 original candidate records plus 1 additional index. Indexes and multi-skill suites are not single skills that perform one research task. Field notes are in [references/skill-sources/catalog.md](references/skill-sources/catalog.md).
 
 <a id="categories"></a>
 
 ## Categories
 
-| | Category | Records |
+| | Category | Entries |
 | --- | --- | ---: |
-| 01 | [01. Research Discovery](#01-research-discovery) | 7 |
-| 02 | [02. Literature Search](#02-literature-search) | 5 |
-| 03 | [03. Literature Review](#03-literature-review) | 5 |
-| 04 | [04. Research Methodology](#04-research-methodology) | 5 |
-| 05 | [05. Data Analysis](#05-data-analysis) | 14 |
-| 06 | [06. Scientific Visualization](#06-scientific-visualization) | 10 |
-| 07 | [07. Academic Writing](#07-academic-writing) | 3 |
-| 08 | [08. Academic Editing](#08-academic-editing) | 1 |
-| 09 | [09. Paper Review](#09-paper-review) | 2 |
-| 10 | [10. Thesis & Formatting](#10-thesis-and-formatting) | 3 |
-| 11 | [11. Research Collections](#11-research-collections) | 15 |
+| 01 | [Research Discovery](#01-research-discovery) | 7 |
+| 02 | [Literature Search](#02-literature-search) | 5 |
+| 03 | [Literature Review](#03-literature-review) | 5 |
+| 04 | [Research Methodology](#04-research-methodology) | 5 |
+| 05 | [Data Analysis](#05-data-analysis) | 14 |
+| 06 | [Scientific Visualization](#06-scientific-visualization) | 10 |
+| 07 | [Academic Writing](#07-academic-writing) | 3 |
+| 08 | [Academic Editing](#08-academic-editing) | 1 |
+| 09 | [Paper Review](#09-paper-review) | 2 |
+| 10 | [Thesis and Formatting](#10-thesis-and-formatting) | 3 |
+| 11 | [Research Collections](#11-research-collections) | 15 |
 
 Section 11 has 15 entries: 14 suites or indexes from the 69 records, plus [O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills) from the index sheet.
 
 <a id="collection"></a>
 
-## Skills Collection
+## Collection
 
-Different skills in the same repository are listed separately. Similar names in different repositories are also kept separate. Descriptions follow the candidate summaries. They do not add databases, platforms, or star counts that were not recorded.
+Different skills in one repository are listed separately. Similar names in different repositories are kept separate. The notes follow the skill file or repository home page read on 2026-12-17. They do not add databases, platforms, or star counts that those files do not state.
 
 <a id="01-research-discovery"></a>
 
 ## 01. Research Discovery
 
-Directions, topics, research questions, gaps, and hypotheses. A project is listed here only when the candidate summary describes ideation or gap finding. The result is a proposal, not a finding.
+Skills that turn an observation into hypotheses, look for gaps, and shape a topic. They belong before a project is fixed. The output is a proposal, not a finding.
 
 ### [Hypothesis Generation](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/hypothesis-generation)
 
-Turns observations into testable hypotheses, competing explanations, distinguishing predictions, and a preregistration-style analysis plan. A hypothesis here is a proposal, not a finding.
+Turns an observation into a testable plan: candidate hypotheses, rival explanations, causal or associational claims, discriminating predictions, measurements, and a preregistration-ready analysis. The skill file says a hypothesis is a proposal, not a finding, fact, or recommendation. Bundled scripts use the local Python standard library only, with no network and no credentials. Use it before an experiment, when a preliminary observation still needs a transparent test.
 
-**Use:** STEM graduate students and researchers forming hypotheses
+**Use:** STEM researchers turning an observation into a test plan
 
 **Type:** Individual skill
 
@@ -98,9 +94,9 @@ Turns observations into testable hypotheses, competing explanations, distinguish
 
 ### [Scientific Brainstorming](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/scientific-brainstorming)
 
-Separates idea generation from judging evidence, and keeps assumptions, a counter-review, and a decision record. The output is a research proposal, not a finding.
+Separates early direction-finding into independent idea generation, explicit assumptions, adversarial review, and a decision log. The skill file keeps ideation, evidence assessment, and hypothesis testing apart, and states that brainstorming cannot validate a hypothesis. The core workflow does not need a network; optional scripts stay on the local standard library. Use it when a topic is still open and several directions need comparison.
 
-**Use:** Topic selection and interdisciplinary teams
+**Use:** Labs and teams comparing early research directions
 
 **Type:** Individual skill
 
@@ -112,9 +108,9 @@ Separates idea generation from judging evidence, and keeps assumptions, a counte
 
 ### [Archora: Hypothesis](https://github.com/richard-kim-79/archora-skills/tree/HEAD/skills/hypothesis)
 
-Builds structured, falsifiable hypotheses from the user's notes and materials.
+Reads the notes and documents the user supplies, extracts themes, and produces four to six falsifiable hypotheses with high, medium, or low confidence based on evidence in that material. The skill file asks for specific, refutable claims that trace back to the supplied content rather than general knowledge. No license file was detected; a MIT line in the skill front matter is not a repository license. Use it when existing notes need structured hypotheses.
 
-**Use:** Research ideation and hypothesis formation
+**Use:** Ideation from notes the researcher already has
 
 **Type:** Individual skill
 
@@ -122,13 +118,13 @@ Builds structured, falsifiable hypotheses from the user's notes and materials.
 
 **Repository:** [richard-kim-79/archora-skills](https://github.com/richard-kim-79/archora-skills)
 
-**License:** Not confirmed. No license file was detected on 2026-12-17. The candidate sheet notes a MIT claim in the skill front matter; that is not a repository license.
+**License:** Not confirmed. No license file was detected on 2026-12-17. A MIT claim in the skill front matter is not a repository license.
 
 ### [Research Gap Finder](https://github.com/chtc66/academic-skills/tree/HEAD/research-gap-finder)
 
-Looks for evidence-backed gaps in the literature and in early ideas, and cautions against overclaiming novelty. A search that returns nothing is not itself a gap.
+Given a topic, a set of papers, or an early idea, it maps existing coverage, method lines, bottlenecks, and controversies, then suggests possible gaps and small entry questions. The skill file distinguishes a real gap from incomplete reading, and it downgrades the result to an unverified lead when the papers are few. Use it while narrowing a thesis topic. A search miss is not novelty.
 
-**Use:** Thesis topics and literature reviews
+**Use:** Thesis topics and gap framing before a review
 
 **Type:** Individual skill
 
@@ -140,9 +136,9 @@ Looks for evidence-backed gaps in the literature and in early ideas, and caution
 
 ### [Literature Weakness Scanner](https://github.com/flonat/flonat-research/tree/HEAD/skills/weakness-scanner)
 
-Scans papers for weak arguments, unsupported assumptions, and contradictory findings. Checking contradictions may depend on an external command-line tool.
+Scans a literature set for recurring weak arguments, unsupported assumptions, and findings contradicted elsewhere. The skill file expects a bibliography, a paper directory, or roughly ten to twenty papers, and it reviews other people's work rather than peer-reviewing the user's manuscript. Contradiction checks may call an external search tool. Use it before writing a contribution statement.
 
-**Use:** Literature reviews and research-problem arguments
+**Use:** Stress-testing a set of papers before a contribution claim
 
 **Type:** Individual skill
 
@@ -154,9 +150,9 @@ Scans papers for weak arguments, unsupported assumptions, and contradictory find
 
 ### [Brainstorming Research Ideas](https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/HEAD/21-research-ideation/brainstorming-research-ideas)
 
-Proposes research directions with a structured ideation frame. It does not establish that an idea is novel.
+Uses ten complementary ideation frames, including problem-first and solution-first starting points, to move from a vague interest to a defensible direction. The skill file says not to use it once the question is already defined, or when the need is experimental design or a literature review. It does not prove that an idea is novel. Use it for a new topic, a pivot, or a lab brainstorm. Each frame targets a different mode of thinking and can be used alone or together.
 
-**Use:** Labs, graduate students, and researchers starting a topic
+**Use:** Starting or pivoting a research direction
 
 **Type:** Individual skill
 
@@ -168,9 +164,9 @@ Proposes research directions with a structured ideation frame. It does not estab
 
 ### [Claude Scholar: Research Ideation](https://github.com/Galaxy-Dawn/claude-scholar/tree/HEAD/skills/research-ideation)
 
-Forms a research plan with 5W1H, systematic-review thinking, multidimensional gap analysis, and SMART questions. It depends on Zotero MCP.
+Turns a vague idea into a traceable research contract: question, hypothesis, evidence needs, falsification criteria, method choice, and the next action. The skill file includes 5W1H brainstorming and says web search can consult sources such as arXiv and Google Scholar. That is a startup workflow, not a completed search. Use it at the beginning of a doctoral project; search depends on the host environment. It does not include a database client; search depends on the host environment.
 
-**Use:** Topic selection and doctoral project planning
+**Use:** Early project planning, including doctoral topics
 
 **Type:** Individual skill
 
@@ -184,13 +180,13 @@ Forms a research plan with 5W1H, systematic-review thinking, multidimensional ga
 
 ## 02. Literature Search
 
-Search tools whose summaries name a real source: bioRxiv, arXiv and OpenReview, CNKI, patent prior art, and BibTeX lookup through Crossref, PubMed, arXiv, and Semantic Scholar. Patent search is not journal search.
+Search skills whose files name a real source: preprints, conference feeds, CNKI, patents, or paper identifiers. Patent search is not journal search. Check access and APIs first.
 
 ### [bioRxiv Database Search](https://github.com/OpenLAIR/dr-claw/tree/HEAD/skills/biorxiv-database)
 
-Searches bioRxiv metadata by keyword, author, date, and subject, and can retrieve PDFs. A preprint should be distinguished from the published version.
+Searches bioRxiv preprints in Python. The skill file supports keyword, author, date, and subject-category queries, returns JSON with titles, abstracts, DOIs, and citation fields, and can download PDFs. Keywords default to the title and abstract. Results are preprints and should be distinguished from the published version. Use it to track recent life-science preprints. It can also follow one author across a date range.
 
-**Use:** Life-science researchers searching preprints
+**Use:** Life scientists searching bioRxiv
 
 **Type:** Individual skill
 
@@ -202,7 +198,7 @@ Searches bioRxiv metadata by keyword, author, date, and subject, and can retriev
 
 ### [CCF Literature Monitor](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-literature-monitor)
 
-Watches arXiv, OpenReview, and conference sources for papers close to a research idea. Source coverage can change.
+Watches arXiv, OpenReview, conference and journal feeds, labs, and named competitors for new work that overlaps a current idea. The skill file asks for dated evidence and for what changed since the last scan, and it labels overlap as relax, research, or follow-up. It is not the broader related-work searcher in the same repository. Coverage can change. Use it for a recurring computer-science watch.
 
 **Use:** Computer-science researchers monitoring new papers
 
@@ -216,9 +212,9 @@ Watches arXiv, OpenReview, and conference sources for papers close to a research
 
 ### [CNKI Skills](https://github.com/cookjohn/cnki-skills/tree/HEAD/skills/cnki-search)
 
-Searches CNKI through Chrome DevTools and extracts metadata. It must not bypass CNKI access controls.
+Opens the CNKI search page through Chrome DevTools and, for Chinese or English keywords, returns the result count plus title, link, author, journal, and date. The skill file includes a check for whether a captcha is actually visible. It depends on the user's own lawful access and must not bypass CNKI controls. No license file was detected. Use it only with an authorized CNKI session. To open one hit, the skill file says to use the result link directly.
 
-**Use:** Authors of Chinese papers who already have legal CNKI access
+**Use:** Chinese-literature search where the user already has CNKI access
 
 **Type:** Skill inside a suite
 
@@ -230,9 +226,9 @@ Searches CNKI through Chrome DevTools and extracts metadata. It must not bypass 
 
 ### [Patent Research](https://github.com/borghei/Claude-Skills/tree/HEAD/research/patent)
 
-Searches patent prior art and sketches an IP map plus a preliminary patentability view. This is not a patent attorney's legal opinion.
+Helps plan a prior-art search, maps a supplied patent list by owner, class, and year, and checks an invention against patentability criteria. Freedom-to-operate can also be discussed. The skill file expects an invention description, CPC or IPC classes, and target jurisdictions. This is not journal search and not a patent attorney's opinion. The front matter says MIT plus Commons Clause; the repository SPDX remains unidentified.
 
-**Use:** Technical prior-art search and technology transfer
+**Use:** Prior-art search and IP landscaping, not journal search
 
 **Type:** Individual skill
 
@@ -240,13 +236,13 @@ Searches patent prior art and sketches an IP map plus a preliminary patentabilit
 
 **Repository:** [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills)
 
-**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17. A MIT claim in the skill front matter is not a repository license.
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17. The skill front matter says MIT plus Commons Clause, which is not a repository license.
 
 ### [Wenxian](https://github.com/njzjz/wenxian/tree/HEAD/skill)
 
-Builds BibTeX from a DOI, PMID, arXiv ID, or title by querying Crossref, PubMed, arXiv, and Semantic Scholar.
+Converts a DOI, PMID, arXiv ID, or paper title into BibTeX, plain text, or Markdown references. The skill file says it queries those identifiers and needs Python 3.10 or newer, with uv recommended. It builds citation entries, not a literature review. The license is LGPL-3.0, and redistribution duties follow that text. Titles with spaces need quoting, as the tool describes. It does not judge whether a paper supports a claim.
 
-**Use:** Building and maintaining BibTeX entries
+**Use:** Building BibTeX and other citation entries
 
 **Type:** Individual skill
 
@@ -260,13 +256,13 @@ Builds BibTeX from a DOI, PMID, arXiv ID, or title by querying Crossref, PubMed,
 
 ## 03. Literature Review
 
-Close reading, comparison, integrative review, and PRISMA systematic review. The systematic-review entry does not include meta-analysis statistics. Review suites stay in section 11.
+Close reading, comparison across papers, and PRISMA review writing, after papers are in hand. The systematic-review entry does not pool statistics or replace a finished search.
 
 ### [Critical Integrative Review](https://github.com/ozzyzhou99/critical-integrative-review-skill/tree/HEAD/write-critical-literature-review)
 
-Builds a theory-oriented review around one question, with a claim-source ledger and a synthesis matrix, instead of a stack of abstracts. The review has to rest on real papers.
+Designs a critical integrative review around one question: compare traditions, keep a claim-source ledger, a synthesis matrix, and a gap ledger, and develop bounded propositions. The skill file forbids treating a stack of abstracts as a review, and it forbids the word systematic unless a search protocol exists. A seed reading list is not representative evidence. Use it to plan or restructure a conceptual or methodological review.
 
-**Use:** Thesis literature reviews and theoretical reviews
+**Use:** Theory-building and thesis literature reviews
 
 **Type:** Individual skill
 
@@ -278,9 +274,9 @@ Builds a theory-oriented review around one question, with a claim-source ledger 
 
 ### [Paper Analyzer](https://github.com/zsyggg/paper-craft-skills/tree/HEAD/skills/paper-analyzer)
 
-Turns a paper into a detailed HTML reading view, with code search, rendered formulas, and figures. Formulas and citations still need checking against the source.
+Turns a paper into a shareable HTML essay. The skill file requires six steps: obtain the full text, look for public code, analyze the method, choose a style, write the page, and review it. The academic style asks for rendered formulas and cited figures. Code and formulas still need checking against the source. No license file was detected. Use it for a close reading of one paper, not as an independent verification of the claims. The academic style sets its own minimum for formulas and figure citations.
 
-**Use:** Close reading of a paper
+**Use:** Close reading of a single paper
 
 **Type:** Individual skill
 
@@ -292,9 +288,9 @@ Turns a paper into a detailed HTML reading view, with code search, rendered form
 
 ### [Paper2Scroll](https://github.com/khuang9104/paper2scroll/tree/HEAD/skills/paper2scroll)
 
-Turns papers into sourced vertical infographics, with claim-evidence tables and cross-paper synthesis figures.
+Makes one standalone vertical figure per PDF, plus a claim-evidence table; several sources also get one to five synthesis figures. The skill file puts accuracy ahead of compression and appearance, and the language is configurable, including a bilingual default. The figures aid reading; claims still need to be checked against the source. Use it to compare papers or explain them in a seminar. Different versions of the same study each get a figure, with the relationship labeled.
 
-**Use:** Paper summaries and comparison across papers
+**Use:** Visual comparison across paper PDFs
 
 **Type:** Individual skill
 
@@ -306,9 +302,9 @@ Turns papers into sourced vertical infographics, with claim-evidence tables and 
 
 ### [SLR PRISMA](https://github.com/keemanxp/slr-prisma)
 
-Walks a systematic review through the PRISMA 2020 checklist and can produce a Word manuscript, a PRISMA flow diagram, and APA 7 references. It does not run a meta-analysis.
+Walks a systematic review through the 27-item PRISMA 2020 checklist, including inclusion rules, how to write a search strategy, study selection, risk of bias, and narrative synthesis. The skill file produces a journal-style Word manuscript, an annotated flow diagram, and APA 7th references. It does not pool statistics for a meta-analysis, and it does not replace a search that has already been run. The checklist is for drafting section by section. It does not mean a database search has been executed.
 
-**Use:** Systematic reviews and scoping reviews
+**Use:** Writing or auditing a PRISMA systematic review
 
 **Type:** Individual skill
 
@@ -320,9 +316,9 @@ Walks a systematic review through the PRISMA 2020 checklist and can produce a Wo
 
 ### [Surveying Literature](https://github.com/chgagne/claude-skills-research/tree/HEAD/surveying-literature)
 
-Expands related work with a citation graph and separate topic searches, then weighs how candidate papers affect a novelty claim. No hits does not mean the literature is empty.
+Starts from a draft and looks for related work it missed. The skill file builds a small set of precise queries around a method, system, or author, uses web search, and treats a citation-graph script as optional. It says an empty result does not mean the literature is empty, and the search is opt-in rather than a built-in database. Use it before a novelty claim, not as a systematic review.
 
-**Use:** Related-work sections and novelty checks
+**Use:** Checking what a related-work section missed
 
 **Type:** Individual skill
 
@@ -336,13 +332,13 @@ Expands related work with a citation graph and separate topic searches, then wei
 
 ## 04. Research Methodology
 
-Experiment design, conjoint survey experiments, clinical-trial protocol drafting, grant structure, and Lean 4 formal proof. A protocol draft is a writing aid. Lean 4 is not a general design tool.
+Experiment design, conjoint studies, clinical protocols, grant structure, and Lean 4 proof. The fields differ. A protocol draft does not replace ethics or regulatory review.
 
 ### [Clinical Trial Protocol](https://github.com/anthropics/healthcare/tree/HEAD/plugins/healthcare/skills/clinical-trial-protocol)
 
-Drafts a clinical-trial protocol for a device or drug and can look up similar registered trials. It is a writing aid, not an ethics or regulatory review.
+Drafts a clinical-trial protocol for a drug or medical device. The skill file also describes looking up similar trials, regulatory guidance, and published protocols. The workflow is modular. No license file was detected. It is a writing aid and does not replace ethics review, regulatory review, or the sponsor's responsibility. Use it when clinicians need a protocol draft. Similar-trial lookup and the protocol text are separate steps that can be resumed.
 
-**Use:** Clinical researchers drafting a protocol
+**Use:** Drafting a drug or device trial protocol
 
 **Type:** Individual skill
 
@@ -354,9 +350,9 @@ Drafts a clinical-trial protocol for a device or drug and can look up similar re
 
 ### [Conjoint Experiment Designer](https://github.com/scdenney/open-science-skills/tree/HEAD/plugin/skills/conjoint-design)
 
-Plans a conjoint survey experiment, including attributes, randomization, orthogonality, statistical power, and AMCE/AMIE estimates.
+Designs a conjoint or factorial-vignette experiment: attribute structure, randomization limits, effective sample size, forced choice or rating, and estimands such as AMCE, marginal means, and AMIE. The skill file says a conjoint is the wrong tool for a single treatment or for attributes that cannot be randomized independently. The SPDX license is unidentified. Use it while designing a marketing, social, or policy survey, not to analyze an export.
 
-**Use:** Marketing, social science, and policy survey experiments
+**Use:** Designing conjoint and vignette experiments
 
 **Type:** Individual skill
 
@@ -368,9 +364,9 @@ Plans a conjoint survey experiment, including attributes, randomization, orthogo
 
 ### [Experimental Design](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/experimental-design)
 
-Designs randomized, block, factorial, crossover, cluster, and adaptive experiments. It does not replace ethics approval.
+Chooses the study structure before data collection: randomization, blocking, factorial or fractional-factorial layouts, response surfaces, crossover, repeated measures, cluster randomization, and sequential designs. The skill file sends sample-size calculation to another skill and keeps analysis of existing data separate. Design matrices need Python with numpy, pandas, and pydoe. It does not replace ethics approval. Use it while planning an experiment in science, engineering, or medicine.
 
-**Use:** Experimental science, engineering, and medical studies
+**Use:** Planning assignment and controls before data collection
 
 **Type:** Individual skill
 
@@ -382,9 +378,9 @@ Designs randomized, block, factorial, crossover, cluster, and adaptive experimen
 
 ### [Lean 4 Theorem Proving](https://github.com/cameronfreer/lean4-skills/tree/HEAD/plugins/lean4/skills/lean4)
 
-Formalizes statements in Lean 4 and mathlib, looks up lemmas, checks axioms, and searches for counterexamples. It is not a general mathematics-writing tool.
+Edits Lean 4 proofs, debugs build errors, searches mathlib for lemmas, checks sorries and axioms, and looks for counterexamples. The skill file says not to use it for Coq, Isabelle, or other provers. It depends on a local Lean and mathlib installation and is not a general mathematics-writing tool. Use it for formal proof in mathematics or theoretical computer science. It searches mathlib for an existing lemma before writing a new proof. A build with no sorry is what the skill treats as an accepted proof.
 
-**Use:** Mathematics and theoretical computer science
+**Use:** Lean 4 and mathlib formalization
 
 **Type:** Individual skill
 
@@ -396,9 +392,9 @@ Formalizes statements in Lean 4 and mathlib, looks up lemmas, checks axioms, and
 
 ### [Grant Proposal Skill](https://github.com/borghei/Claude-Skills/tree/HEAD/research/grants)
 
-Structures a grant proposal, compares possible funders, and sketches a budget. The current official call still governs eligibility and budget rules.
+Checks whether a funder and a specific call are worth an application, then reviews proposal structure, narrative, budget, and common pre-submission failures. The skill file names government, foundation, and SBIR-style calls as examples, but it requires the user's actual solicitation. The front matter says MIT plus Commons Clause; the repository SPDX is unidentified. Use it to structure an application. The current official call still governs. Page limits, review criteria, and the budget have to follow the user's solicitation, not a fixed template.
 
-**Use:** Grant and project proposals
+**Use:** Grant fit, structure, and budget before submission
 
 **Type:** Individual skill
 
@@ -406,19 +402,19 @@ Structures a grant proposal, compares possible funders, and sketches a budget. T
 
 **Repository:** [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills)
 
-**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17. A MIT claim in the skill front matter is not a repository license.
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17. The skill front matter says MIT plus Commons Clause, which is not a repository license.
 
 <a id="05-data-analysis"></a>
 
 ## 05. Data Analysis
 
-Data dictionaries, dataset search, machine-learning logs, reproduction materials, and statistical analysis. Most entries target a specific method or package.
+Data dictionaries, dataset search, experiment logs, leakage checks, and statistical or econometric analysis. Most entries are tied to one language or method.
 
 ### [Dataset Codebook Generator](https://github.com/Aperivue/medsci-skills/tree/HEAD/skills/generate-codebook)
 
-Builds a Markdown or JSON data dictionary for a table, and marks unknown codes as unknown rather than guessing them.
+Builds a data dictionary for a table. The skill file accepts CSV, Excel, Parquet, Stata, and SAS, profiles each variable's type, levels, range, and missingness with a local pandas script, and writes Markdown plus JSON. Coded values whose meaning is not in the file are marked unknown rather than guessed. Data stays local. Use it as the first step in quantitative or medical data management. It can write Markdown only or JSON only, and it can cap how many category levels are expanded.
 
-**Use:** Quantitative studies and medical data management
+**Use:** Documenting variables in a tabular dataset
 
 **Type:** Individual skill
 
@@ -430,9 +426,9 @@ Builds a Markdown or JSON data dictionary for a table, and marks unknown codes a
 
 ### [Dataset Discovery](https://github.com/OpenLAIR/dr-claw/tree/HEAD/skills/dataset-discovery)
 
-Searches Hugging Face, OpenML, GitHub, and paper citations for task-fit datasets, then deduplicates and ranks them. Each dataset's license still needs its own check.
+Searches Hugging Face, OpenML, GitHub, and paper sources for datasets that fit a task, then deduplicates them and lists source, size, license, and link. The skill file allows filters for modality and scale. A hit is not permission to train or publish; dataset licenses, personal data, and scope still need their own check. The SPDX license is unidentified. Use it when a machine-learning project needs data. After deduplication and ranking it returns at most thirty rows by default, including downloads and tags.
 
-**Use:** Machine learning and computational research
+**Use:** Finding machine-learning datasets
 
 **Type:** Individual skill
 
@@ -444,9 +440,9 @@ Searches Hugging Face, OpenML, GitHub, and paper citations for task-fit datasets
 
 ### [PhD Skills: Dataset Curation](https://github.com/fcakyon/phd-skills/tree/HEAD/plugin/skills/dataset-curation)
 
-Inspects bias, distribution, and fairness in a dataset before model training. It applies to machine-learning datasets, not to general social-survey quality.
+Before training, it inspects class distribution, label co-occurrence, source diversity, and fairness, and discusses whether stratified sampling or reweighting is feasible. The skill file targets machine-learning data, not the quality of a social survey. It does not rewrite a paper's conclusions. Use it to find class imbalance and spurious correlations. It separates an imbalance that reflects the world from one that could make predictions unfair.
 
-**Use:** Machine-learning and AI dataset work
+**Use:** Bias and fairness checks on an ML dataset
 
 **Type:** Individual skill
 
@@ -458,9 +454,9 @@ Inspects bias, distribution, and fairness in a dataset before model training. It
 
 ### [Data Leakage Audit](https://github.com/isshikiayane/research-workflow-skills/tree/HEAD/data-leakage-audit)
 
-Reviews train-test contamination, temporal and spatial leakage, target leakage, preprocessing leakage, and evaluation contamination.
+Checks whether a machine-learning pipeline keeps its evaluation boundary: identifier overlap across train, validation, and test, temporal or spatial leakage, target leakage, duplicates, and preprocessing that is only legal after the split. The skill file says to read split manifests and feature code first. Finding no obvious problem is not a certificate of no leakage. Use it before an experiment and after a pipeline change.
 
-**Use:** Machine learning and predictive modeling
+**Use:** Auditing train-test and feature leakage
 
 **Type:** Individual skill
 
@@ -472,9 +468,9 @@ Reviews train-test contamination, temporal and spatial leakage, target leakage, 
 
 ### [Experiment Log Summarizer](https://github.com/chtc66/academic-skills/tree/HEAD/experiment-log-summarizer)
 
-Summarizes machine-learning experiment logs as structured Chinese, and separates evidence from inference. Missing runs must not be filled in.
+Turns training logs, evaluation results, hyperparameter changes, and notes into a Chinese experiment record: goal, changes, numeric results, causes explicitly marked as inference, the current best configuration, and a weekly abstract. The skill file forbids filling in missing runs and treating one fluctuation as a stable result. Use it for a lab recap. When a configuration was repeated, it prefers the stable trend over one swing.
 
-**Use:** Lab notes and machine-learning experiment logs
+**Use:** Summarizing ML logs in Chinese
 
 **Type:** Individual skill
 
@@ -486,9 +482,9 @@ Summarizes machine-learning experiment logs as structured Chinese, and separates
 
 ### [PhD Skills: Compare](https://github.com/fcakyon/phd-skills/tree/HEAD/plugin/skills/compare)
 
-Compares machine-learning experiments with epochs aligned, and separates proxy metrics from the downstream goal. It needs a Weights & Biases key or a local configuration.
+Compares training runs only after aligning them to the same step or epoch, and it separates proxy metrics from the downstream target. The skill file detects Weights & Biases, Neptune, MLflow, TensorBoard, or local result files. Comparing an in-progress run with a baseline's final score is treated as an error. The tracker may need its own key. Use it for ablations and model selection. It can also draft an experiment report, and it blocks comparing an in-progress epoch with a baseline's final score.
 
-**Use:** Model comparisons and ablation studies
+**Use:** Same-epoch comparison of ML runs
 
 **Type:** Individual skill
 
@@ -500,9 +496,9 @@ Compares machine-learning experiments with epochs aligned, and separates proxy m
 
 ### [PhD Skills: Debug](https://github.com/fcakyon/phd-skills/tree/HEAD/plugin/skills/debug)
 
-Diagnoses a failed experiment from process state, GPU, disk, logs, and checkpoints. This is engineering debugging, not prose editing.
+When a machine-learning run fails, it first checks the process, system log, GPU, disk, and checkpoints, then states a cause as a hypothesis and tests it with a small run. The skill file rejects guessing a cause and editing code first. This is engineering diagnosis, not prose editing. Use it for divergence, out-of-memory failures, or a hung process. Process state, GPU memory, and disk space are evidence to collect before any cause is stated.
 
-**Use:** AI and machine-learning labs
+**Use:** Diagnosing a failed training run
 
 **Type:** Individual skill
 
@@ -514,9 +510,9 @@ Diagnoses a failed experiment from process state, GPU, disk, logs, and checkpoin
 
 ### [PhD Skills: Reproduce](https://github.com/fcakyon/phd-skills/tree/HEAD/plugin/skills/reproduce)
 
-Moves from an arXiv paper toward a measurable reproduction, and accounts for missing code, hyperparameters, and private data.
+Starts from an arXiv or proceedings link and reproduces a machine-learning paper: fetch the paper, look for official code, list missing training scripts and hyperparameters, and, when data are private, say which similar public dataset was substituted. The skill file splits the work into stages and asks for a measurable gap versus the paper's number. The report has to state the environment and what did not match.
 
-**Use:** Paper reproduction in computing research
+**Use:** Reproducing an ML paper from a public link
 
 **Type:** Individual skill
 
@@ -528,9 +524,9 @@ Moves from an arXiv paper toward a measurable reproduction, and accounts for mis
 
 ### [Prepare Artifacts](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/tree/HEAD/skills/prepare-artifacts)
 
-Prepares artifact-evaluation materials, anonymization, badge categories, and archive notes for Zenodo or Software Heritage.
+Packages code and data as a submittable reproducibility artifact: an artifact README, dependencies and run steps, an anonymized repository for double-blind review, and archive notes for Zenodo and Software Heritage. The skill file checks the package against badge categories, while saying the current year's rules must be re-read. It does not run the experiments or submit them. Use it for artifact tracks at systems, programming-languages, and machine-learning venues.
 
-**Use:** Artifact evaluation and open-science submissions
+**Use:** Packaging code for artifact evaluation
 
 **Type:** Individual skill
 
@@ -542,9 +538,9 @@ Prepares artifact-evaluation materials, anonymization, badge categories, and arc
 
 ### [Guided Statistical Analysis](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/statistical-analysis)
 
-Chooses a statistical test, checks assumptions, computes effect sizes, and drafts an APA-style results report. The researcher still confirms the test.
+Selects a test for a stated research question and checks assumptions. It covers t-tests, ANOVA, chi-square, correlation, regression, nonparametric tests, and Bayesian analysis, with effect sizes, power, and an APA-style results draft. The skill file says a numeric screen cannot certify the assumptions. The researcher still confirms the variables and the design. Running it needs a scientific Python environment.
 
-**Use:** Quantitative work in psychology, education, medicine, and social science
+**Use:** Choosing and reporting a statistical test
 
 **Type:** Individual skill
 
@@ -556,9 +552,9 @@ Chooses a statistical test, checks assumptions, computes effect sizes, and draft
 
 ### [Medical Statistical Analysis](https://github.com/Aperivue/medsci-skills/tree/HEAD/skills/analyze-stats)
 
-Drafts Python or R for diagnostic accuracy, agreement, survival analysis, propensity scores, and weighted analysis. Identifiable health data must not be uploaded.
+Generates reproducible Python or R for medical analysis and publication tables or figures. The skill file covers baseline tables, diagnostic accuracy, agreement, regression, survival, propensity scores, weighting, and repeated measures. Pooling studies and sample-size calculation belong to other skills. Confirm that identifiable health data are absent before opening a file. Sample-size calculation and pooling across studies are outside this skill.
 
-**Use:** Medical statistics and clinical research
+**Use:** Medical and clinical statistics on de-identified data
 
 **Type:** Individual skill
 
@@ -570,9 +566,9 @@ Drafts Python or R for diagnostic accuracy, agreement, survival analysis, propen
 
 ### [Complex Survey Analysis (Python)](https://github.com/DAAF-Contribution-Community/daaf/tree/HEAD/.claude/skills/svy)
 
-Handles strata, PSUs, weights, variance estimation, and weighted GLMs for complex survey samples in Python.
+Analyzes complex survey samples with the Python package svy. The skill file requires strata, PSUs, and weights, and it covers Taylor linearization, balanced repeated replication, jackknife, and bootstrap, plus survey-weighted GLMs and domain estimates. It states that ordinary weighted least squares is not a substitute for the sample design. Named examples include public surveys such as NHANES. The license is LGPL-3.0. If the work is in R, use the survey skill in the same repository.
 
-**Use:** Survey samples in public health and social science
+**Use:** Design-based analysis of complex surveys in Python
 
 **Type:** Individual skill
 
@@ -584,9 +580,9 @@ Handles strata, PSUs, weights, variance estimation, and weighted GLMs for comple
 
 ### [Complex Survey Analysis (R)](https://github.com/DAAF-Contribution-Community/daaf/tree/HEAD/.claude/skills/survey-r)
 
-Uses the R survey package for complex samples, weighted regression, domain estimates, and replicate weights. It is not for an unweighted simple random sample.
+Does the same class of complex-survey analysis in R with the survey package: svydesign specifies the design, then means, totals, proportions, and survey-weighted regression can be estimated, including replicate weights. The skill file says that lm with weights is not survey inference. It is the R counterpart of svy in the same repository; the difference is the language and the function names. Do not use it without design weights. The license is LGPL-3.0. Descriptive estimates include quantiles, and regression can cover ordinal outcomes and Cox models.
 
-**Use:** Survey samples in public health and social science
+**Use:** Design-based analysis of complex surveys in R
 
 **Type:** Individual skill
 
@@ -598,9 +594,9 @@ Uses the R survey package for complex samples, weighted regression, domain estim
 
 ### [Fixest](https://github.com/DAAF-Contribution-Community/daaf/tree/HEAD/.claude/skills/fixest)
 
-Uses R fixest for high-dimensional fixed effects, instrumental variables, two-way fixed effects, Sun-Abraham difference-in-differences, and robust standard errors.
+Estimates high-dimensional fixed effects in R with fixest, including feols, Poisson and GLM variants, instrumental variables, two-way fixed effects, and Sun-Abraham difference-in-differences. Standard errors can be clustered, heteroskedasticity-robust, or spatial, and etable builds the table. The skill file sends panel random effects to plm and points Python users to pyfixest. Use it for econometric regression; it does not establish the identification argument. The license is LGPL-3.0.
 
-**Use:** Economics and econometrics
+**Use:** Fixed effects, IV, and difference-in-differences in R
 
 **Type:** Individual skill
 
@@ -614,13 +610,13 @@ Uses R fixest for high-dimensional fixed effects, instrumental variables, two-wa
 
 ## 06. Scientific Visualization
 
-Paper figures and research diagrams: TikZ, Draw.io, Mermaid, Matplotlib, biomedical mechanism figures, and method figures.
+TikZ, Draw.io, Mermaid, biomedical schematics, and statistical charts. Most deliver editable source or need a local compiler. Planning a figure is not a finished publication graphic.
 
 ### [Academic Figure Drawing (TikZ)](https://github.com/nanoAgentTeam/research-claw/tree/HEAD/config/.skills/figure-drawing)
 
-Draws academic figures as standalone TikZ, compiled to PDF, and asks for a compile plus a visual check before the figure is inserted.
+Writes each paper figure as its own TikZ file, compiles it to PDF or PNG, and inserts it with an include-graphics command. The skill file forbids placing a TikZ environment directly in a section. The figure type, such as a taxonomy, architecture, flow, or chart, is chosen first, and a crowded figure is split. A local LaTeX install is required. A successful compile does not mean the science matches the text. The skill file says to split a figure with too many nodes and to check it visually before insertion.
 
-**Use:** LaTeX papers that need TikZ figures
+**Use:** Standalone TikZ figures for LaTeX papers
 
 **Type:** Individual skill
 
@@ -632,9 +628,9 @@ Draws academic figures as standalone TikZ, compiled to PDF, and asks for a compi
 
 ### [Biomedical Mechanism Figures](https://github.com/yiyanli123/biorender-mechanism-figures-skill/tree/HEAD/biorender-mechanism-figures)
 
-Plans biomedical pathway figures, signaling diagrams, and graphical abstracts, and writes vector or high-resolution drawing instructions. Third-party asset terms, including BioRender, still apply.
+Plans pathway diagrams, signaling mechanisms, and graphical abstracts as readable schematics. The default delivery is an editable SVG assembled from icons, not a flat bitmap. The skill file allows an image-generation prompt only when the user asks for one. The mechanism in the figure still needs a domain check. No license file was detected, and third-party icons remain under their own terms.
 
-**Use:** Biomedical and life-science illustrations
+**Use:** Biomedical pathway figures and graphical abstracts
 
 **Type:** Individual skill
 
@@ -646,9 +642,9 @@ Plans biomedical pathway figures, signaling diagrams, and graphical abstracts, a
 
 ### [CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure)
 
-Identifies a paper's study type and mechanism, then chooses a flow chart, architecture diagram, comparison matrix, ablation matrix, or taxonomy tree.
+First identifies a computer-science paper's study type, problem, and method, then chooses a flow, architecture, comparison matrix, ablation matrix, or taxonomy. The skill file forbids a generic input-model-output layout unless the paper actually has that structure. It needs a title, abstract, or method passage as input. The diagram's logic still has to match the text. Use it to plan figures for AI and computer-science papers.
 
-**Use:** Figures for computer-science papers
+**Use:** Choosing a figure structure for a CS paper
 
 **Type:** Individual skill
 
@@ -660,9 +656,9 @@ Identifies a paper's study type and mechanism, then chooses a flow chart, archit
 
 ### [Draw.io Diagrams](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill)
 
-Generates editable Draw.io diagrams and exports PNG, SVG, PDF, or JPG, including flow, architecture, ER, UML, and model diagrams. It needs the draw.io desktop CLI.
+Produces an editable draw.io file rather than only a flat image. The skill file covers architecture, UML, ER, sequence, BPMN, network, and swimlane diagrams, and it can start from code, SQL, or an API description. The core flow needs Python 3; PNG, SVG, or PDF export needs a local draw.io install. Use it for a paper's method or system diagram, and check labels and edges after export. Graphviz is only an optional layout aid. Image export is what needs draw.io.
 
-**Use:** Method diagrams, system architecture, and model structure
+**Use:** Editable architecture and UML diagrams
 
 **Type:** Individual skill
 
@@ -674,9 +670,9 @@ Generates editable Draw.io diagrams and exports PNG, SVG, PDF, or JPG, including
 
 ### [Draw.io Reconstruction](https://github.com/HKUSTDial/Supervisor-Skills/tree/HEAD/others/drawio-reconstruction)
 
-Rebuilds a reference image of a flow, chart, or architecture as an editable Draw.io file. Copyright in the reference image still applies.
+Rebuilds an existing flow, architecture, slide, or interface image as a draw.io file. The skill file puts visual fidelity ahead of a rough semantic match: text and structure use native elements, simple icons use SVG, and complex parts keep a cropped transparent PNG. A file that opens is not a finished reconstruction. Copyright in the reference image still needs its own check. The SPDX license is unidentified.
 
-**Use:** Rebuilding an existing figure as an editable diagram
+**Use:** Rebuilding a reference image as an editable diagram
 
 **Type:** Individual skill
 
@@ -688,9 +684,9 @@ Rebuilds a reference image of a flow, chart, or architecture as an editable Draw
 
 ### [Mermaid Diagram Generator](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/HEAD/skills/mermaid-diagram)
 
-Generates Mermaid flow, sequence, class, ER, and Gantt diagrams and checks their syntax.
+Generates Mermaid code from a description and checks the syntax, writing files under figures. The skill file lists flows, sequences, classes, states, ER diagrams, and Gantt charts among the types. Mathematical notation has to follow Mermaid's math rules. Renderers can differ. Use it for a research flow or an interaction, not as a substitute for a precisely typeset publication figure. The skill file also includes state diagrams and warns that renderers can disagree.
 
-**Use:** Research flowcharts and design sketches
+**Use:** Mermaid flows, sequences, and ER diagrams
 
 **Type:** Individual skill
 
@@ -702,9 +698,9 @@ Generates Mermaid flow, sequence, class, ER, and Gantt diagrams and checks their
 
 ### [OpenTikZ](https://github.com/opentikz/opentikz/tree/HEAD/skills/using-opentikz)
 
-Searches an OpenTikZ icon library and editable templates, then modifies and checks academic figures. The figure still needs a local LaTeX compile.
+Searches the OpenTikZ icon library and editable templates for neural nets, encoders, training pipelines, system blocks, and flowcharts, then copies one into the user's LaTeX project to edit and compile. The skill file says not to modify the library unless the user is contributing to that repository. A local compile is still required. The SPDX license is unidentified. Use it when a paper figure needs editable TikZ source.
 
-**Use:** Neural-network diagrams, flowcharts, and system blocks
+**Use:** Copying and editing a TikZ template
 
 **Type:** Individual skill
 
@@ -716,9 +712,9 @@ Searches an OpenTikZ icon library and editable templates, then modifies and chec
 
 ### [PaperBanana](https://github.com/dwzhu-pku/PaperBanana/tree/HEAD/skill)
 
-Turns method text and a caption into a paper-style method figure through retrieve, plan, style, visualize, and critique stages. It needs an OpenRouter API key. The skill notice and the repository license disagree; see License.
+Builds a method or pipeline figure from a method section and a caption. The skill file describes retrieve, plan, style, visualize, and critique steps, writes a PNG, and can set the aspect ratio and the number of critique rounds. It needs an OpenRouter or Google API key. The skill front matter says MIT-0, while the repository SPDX is Apache-2.0; those notices disagree. The image still has to be checked against the method text. The default canvas is wide, the critique can repeat for several rounds, and the file is a PNG.
 
-**Use:** Method figures for AI and machine-learning papers
+**Use:** Method figures that call an image API
 
 **Type:** Individual skill
 
@@ -726,13 +722,13 @@ Turns method text and a caption into a paper-style method figure through retriev
 
 **Repository:** [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana)
 
-**License:** Apache-2.0 (GitHub SPDX, 2026-12-17). The candidate sheet records a MIT-0 skill notice that conflicts with the repository license. The files were not rechecked one by one.
+**License:** Apache-2.0 (GitHub SPDX, 2026-12-17). The candidate sheet records a MIT-0 skill notice that conflicts with the repository license.
 
 ### [Scientific Illustration Guide](https://github.com/wentorai/research-plugins/tree/HEAD/skills/tools/diagram/scientific-illustration-guide)
 
-Guides graphical abstracts, schematics, research flows, and architecture drawings, with both programmatic and design-tool paths.
+Guides graphical abstracts, research flows, and system architectures, with both a programmatic path and a design-tool path. The skill file's example uses Python to place components and arrows. It supplies composition and steps, not a finished publication figure. The scientific relationships still need the author's check. Use it to settle the reading order before drawing. The example draws ordinary components and databases as different shapes and exports a PDF.
 
-**Use:** Paper illustrations and research schematics
+**Use:** Planning a schematic or graphical abstract
 
 **Type:** Individual skill
 
@@ -744,9 +740,9 @@ Guides graphical abstracts, schematics, research flows, and architecture drawing
 
 ### [Figures4Papers](https://github.com/ChenLiu-1996/figures4papers/tree/HEAD/scientific-figure-making)
 
-Produces Matplotlib figures for submission, including bars, trends, scatters, heatmaps, and multi-panel layouts. Keep the plotting code and the data source.
+Uses Matplotlib for paper, slide, and report figures: bars, trends, scatters, heatmaps, and multi-panel layouts, exported to PDF, SVG, or high resolution in that repository's fonts and palette. The skill file excludes interactive web charts, exploratory-only plots, and Illustrator-first infographics. Keep the plotting code and the data source. The SPDX license is unidentified. It is not for 3D plots, maps, or infographics whose main tool is a design application.
 
-**Use:** Statistical figures for AI conferences and journals
+**Use:** Publication Matplotlib figures
 
 **Type:** Individual skill
 
@@ -760,13 +756,13 @@ Produces Matplotlib figures for submission, including bars, trends, scatters, he
 
 ## 07. Academic Writing
 
-Individual writing skills for a CCF conference paper, an economics paper, and journal-specific revision. Multi-genre writing suites are in section 11.
+Writing skills aimed at CCF conferences, economics papers, and a target journal's style. They constrain argument and evidence. They do not take responsibility for the result.
 
 ### [CCF Paper Writer](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-paper-writer)
 
-Plans, drafts, revises, and adapts a CCF conference paper while keeping the author's research boundary and evidence. Use that year's official template.
+Drafts, revises, and compresses CCF conference prose, and can adapt it for slides. The skill file requires keeping the supplied problem, mechanism, setting, measurements, citation keys, and conclusion unless a change to the research is authorized. Review comments and rebuttals belong to other skills in the same repository. The conference template follows that year's official guide. Use it for the prose of a computer-science conference paper.
 
-**Use:** Writing computer-science conference papers
+**Use:** Drafting and revising CCF conference papers
 
 **Type:** Individual skill
 
@@ -778,9 +774,9 @@ Plans, drafts, revises, and adapts a CCF conference paper while keeping the auth
 
 ### [Econ Writing Skill](https://github.com/hanlulong/econ-writing-skill/tree/HEAD/skills/econ-write)
 
-Turns more than 50 economics writing guides into working rules for drafting and revising economics papers. Those rules are not a general writing standard.
+Rewrites economics papers using a set of economics writing guides. It covers applied empirical, theory, structural, and mixed papers, including abstracts, introductions, results, and literature reviews. The skill file says to preserve the author's meaning and contribution, and it writes for economics PhD readers outside the subfield. It also mentions LaTeX and referee responses, but the rules come from economics and are not a general writing standard.
 
-**Use:** Economics and econometrics papers
+**Use:** Economics papers, not general academic style
 
 **Type:** Individual skill
 
@@ -792,9 +788,9 @@ Turns more than 50 economics writing guides into working rules for drafting and 
 
 ### [Journal Adapt Writing Skill](https://github.com/wantongc/journal-adapt-writing-skill/tree/HEAD/skill)
 
-Reads a target journal's writing habits from a corpus and adjusts the manuscript section by section. It should not change the claims, the data, or the conclusions.
+Observes writing habits in a target journal or field corpus, then revises the manuscript section by section. The skill file has two phases, building a temporary style and applying it, and it forbids new facts, data, or citations and any change to equations, numbers, or citation keys. Corpus papers must not be paraphrased into new claims. Use it to adjust expression before submission, not to change the result.
 
-**Use:** Adjusting a manuscript toward a target journal
+**Use:** Section-level revision toward a target journal
 
 **Type:** Individual skill
 
@@ -808,13 +804,13 @@ Reads a target journal's writing habits from a corpus and adjusts the manuscript
 
 ## 08. Academic Editing
 
-The individual English academic-style skill. Chinese polishing, translation, and response letters appear mainly inside the suites in section 11, and are not split out without a checked summary.
+This category currently has one English style skill based on a public-paper corpus. Chinese polishing and reviewer responses stay with the suites, without invented entries.
 
 ### [academic-writing-skill（509 篇论文语料）](https://github.com/felixschrimpff/academic-writing-skill)
 
-Summarizes scientific writing style from a corpus of public papers, in order to reduce boilerplate and tighten academic prose. The corpus is not included in ScholarKit. This is not a tool for evading text detectors.
+Revises a report, paper section, thesis chapter, or technical report toward habits measured on 509 open-access articles, so the prose is closer to a published paper than to an assistant draft. The skill file infers one of six field families from the material and then loads the matching rules. The corpus is not in ScholarKit, and its copyright is separate. This page does not describe the skill as a way to evade text detectors. The repository license is MIT.
 
-**Use:** English scientific prose
+**Use:** English scientific prose based on a measured corpus
 
 **Type:** Individual skill
 
@@ -828,13 +824,13 @@ Summarizes scientific writing style from a corpus of public papers, in order to 
 
 ## 09. Paper Review
 
-Citation checking, and a conference poster as submission support. Peer review and response letters were not found as separate checked skills; those suites are in section 11.
+Citation checking and conference-poster production. A valid citation does not prove the interpretation. A poster is submission material, not peer review or a rebuttal.
 
 ### [claimcite](https://github.com/wasabihu/claimcite/tree/HEAD/skills/claimcite)
 
-Checks DOI, PMID, and arXiv identifiers, retraction status, BibTeX or LaTeX citations, and verbatim quotations. A valid citation does not prove the author's reading of the source.
+Checks DOIs, PMIDs, and arXiv IDs in a draft, whether a citation matches the adjacent title and year, retraction status, and bibliography entries that are not linked. The skill file offers a command-line tool that does not need an API key, with an optional MCP server. It can find missing or retracted items. It cannot prove that the author's reading of a source is right. Use it to audit citations before submission. It can also flag bibliography entries at the end of a draft that have no identifier.
 
-**Use:** Citation audit and reference checking
+**Use:** Citation, identifier, and retraction checks
 
 **Type:** Individual skill
 
@@ -846,9 +842,9 @@ Checks DOI, PMID, and arXiv identifiers, retraction status, BibTeX or LaTeX cita
 
 ### [Conference Poster Builder](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/pptx-posters)
 
-Builds an editable conference poster from content the author has confirmed, and checks size, print, accessibility, and asset sources.
+Builds a one-slide, macro-free PowerPoint poster from local content and assets the author has already approved, and it checks size, print, accessibility, and asset provenance. The skill file takes a local JSON manifest, with no image service and no network. It stops rather than guesses when authors, funding, figure licenses, or the conference size are missing. The result is a poster file, not a peer review. Local checks do not replace the author's visual check of printing and accessibility.
 
-**Use:** Conference posters
+**Use:** Editable conference posters in PowerPoint
 
 **Type:** Individual skill
 
@@ -860,15 +856,15 @@ Builds an editable conference poster from content the author has confirmed, and 
 
 <a id="10-thesis-and-formatting"></a>
 
-## 10. Thesis & Formatting
+## 10. Thesis and Formatting
 
-Reference formatting, Chinese DOCX, and Chinese-thesis LaTeX. School and journal templates follow the current official rules.
+Reference formatting, Chinese Word files, and Chinese theses in LaTeX. They need the stated API or typesetting program. School and journal templates follow the current official rules.
 
 ### [Qinyan Citation](https://github.com/LeonChaoX/qinyan-academic-skills/tree/HEAD/skills/%E6%B2%81%E8%A8%80%E5%AD%A6%E6%9C%AFskills/qinyan-citation)
 
-Formats citations in GB/T 7714, IEEE, APA, MLA, Chicago, Harvard, and Vancouver through an academic API. It requires QINYAN_API_KEY, and the metadata must be checked by hand.
+Searches through the Qinyan academic API, then formats references in GB/T 7714, IEEE, APA, MLA, Chicago, or Harvard. The skill file chooses Wanfang, Google Scholar, PubMed, or arXiv according to language and field. Missing volume, issue, pages, or DOI must stay blank; they must not be invented. It needs QINYAN_API_KEY. Use it to format citations in a Chinese or English manuscript, then check them by hand. Chinese queries prefer Wanfang, English queries Google Scholar, medical queries PubMed, and computing queries arXiv.
 
-**Use:** Chinese and English manuscripts that need formatted references
+**Use:** Formatted references that require an API key
 
 **Type:** Individual skill
 
@@ -880,9 +876,9 @@ Formats citations in GB/T 7714, IEEE, APA, MLA, Chicago, Harvard, and Vancouver 
 
 ### [DOCX Skill for Chinese Papers](https://github.com/gostyan/docx-skill-4-cn-paper/tree/HEAD/docx-editor-cn)
 
-Creates and edits DOCX files in the manner of Chinese academic papers, including three-line tables and equations. Test the result against the actual school template.
+Creates and edits Chinese academic Word files, including three-line tables and equation blocks inserted from formula text, and it can read tracked changes and comments. The skill file unpacks the DOCX, calls pandoc, and can use LibreOffice for conversion. The front matter says the license is proprietary, while the repository SPDX on 2026-12-17 was MIT; those notices disagree, and LICENSE.txt governs. Pagination and the table of contents still need a test in the school template. Legacy doc files have to be converted first. Three-line tables and equations are inserted into the unpacked XML.
 
-**Use:** Chinese theses, proposals, and academic DOCX files
+**Use:** Chinese DOCX files, three-line tables, and equations
 
 **Type:** Individual skill
 
@@ -890,13 +886,13 @@ Creates and edits DOCX files in the manner of Chinese academic papers, including
 
 **Repository:** [gostyan/docx-skill-4-cn-paper](https://github.com/gostyan/docx-skill-4-cn-paper)
 
-**License:** MIT (GitHub SPDX, 2026-12-17)
+**License:** Repository SPDX was MIT on 2026-12-17. The skill front matter says Proprietary. LICENSE.txt governs.
 
 ### [LaTeX Thesis (Chinese)](https://github.com/bahayonghang/academic-writing-skills/tree/HEAD/academic-writing-skills/latex-thesis-zh)
 
-Helps diagnose Chinese-thesis LaTeX builds, GB/T 7714 references, structure checks, and anonymization for blind review. School formatting rules differ.
+Works on an existing Chinese thesis in LaTeX: XeLaTeX or LuaLaTeX build errors, GB/T 7714, broken equations, chapter structure, and removal of personal data for blind review. The skill file also covers a ledger and point-by-point replies to thesis examiner reports. It does not cover journal rebuttals or defense slides. School rules differ, and examples in the skill are not a universal template. The SPDX license is unidentified.
 
-**Use:** Chinese master's and doctoral theses in LaTeX
+**Use:** Chinese master's and doctoral theses already in LaTeX
 
 **Type:** Individual skill
 
@@ -910,13 +906,13 @@ Helps diagnose Chinese-thesis LaTeX builds, GB/T 7714 references, structure chec
 
 ## 11. Research Collections
 
-Multi-skill suites and resource indexes. An index discovers projects. A suite holds many skills. Neither one is a single skill that performs one research task.
+Multi-skill suites, static indexes, and a daily discovery ranking. They help browsing. An index does not run a research task, and a repository's own count was not audited here.
 
 ### [awesome-research-skills（156 项索引）](https://github.com/neverbiasu/awesome-research-skills)
 
-An index of about 156 research-skill directories, arranged as individual SKILL.md entries from ideation through review. CC0 covers the index only.
+This is a stage-by-stage index, not a skill that runs a research task. The repository home page currently says it lists 158 directories, each one SKILL.md, and records the license, the latest commit, and whether network access or credentials are required. CC0-1.0 covers the index only, not the listed projects. The page also says some entries were walked through by hand; this catalog does not repeat that audit. Use it to discover skills by stage.
 
-**Use:** Finding research skills across the workflow
+**Use:** Discovering research skills from a checked index
 
 **Type:** Resource index
 
@@ -928,9 +924,9 @@ An index of about 156 research-skill directories, arranged as individual SKILL.m
 
 ### [awesome-academic-skills（43 项目录）](https://github.com/cosen1024/awesome-academic-skills)
 
-A selective index of about 43 academic research skills, kept when the entry point, source, and install notes can be checked. A listing is not a runtime test or a quality guarantee.
+This is a machine-readable index of academic skills, not one skill. The repository says it currently keeps 43 high-confidence entries across 13 stages from topic selection to reviewer response, and that each entry must point to a SKILL.md or a suite. It says verification means checking the public entry and install notes, not running the skill, and it is not a quality guarantee. MIT covers the index repository, not the listed projects.
 
-**Use:** A smaller, checkable index of academic skills
+**Use:** A smaller index with a checkable skill entry
 
 **Type:** Resource index
 
@@ -942,9 +938,9 @@ A selective index of about 43 academic research skills, kept when the entry poin
 
 ### [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-A large suite for scientific ideation, hypotheses, study design, literature, statistics, figures, subject databases, and scientific software. Hypothesis Generation, Scientific Brainstorming, Experimental Design, Guided Statistical Analysis, and Conference Poster Builder are listed separately above. The other skills in the suite are not expanded here.
+This is a large multi-discipline suite. The repository introduction shows about 177 skills and mentions many subject databases and scientific software packages. Hypothesis generation, scientific brainstorming, experimental design, statistical analysis, and the conference poster are described above from their own skill files. The other skills were not opened one by one, so the headline count is not a verified capability list. The repository license is MIT; a subdirectory may differ.
 
-**Use:** Multi-discipline scientific skill suites
+**Use:** A large scientific suite; only five skills are described above
 
 **Type:** Multi-skill suite
 
@@ -956,9 +952,9 @@ A large suite for scientific ideation, hypotheses, study design, literature, sta
 
 ### [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
 
-A suite that spans research, drafting, peer review, response letters, and the final manuscript, with several paper and review modes. The license is CC BY-NC 4.0. This page links to the project and does not redistribute it.
+The repository presents a suite from research through publication, with modes for paper structure, writing, review, response, and the final manuscript, and it displays a DOI. The license is CC BY-NC 4.0: the LICENSE text was read, while GitHub SPDX remains NOASSERTION. The non-commercial term does not allow repackaging the content. This page only links to it. Install steps and whether a module fits a field follow the upstream repository. The home page says the researcher keeps the decisions, and install steps follow that repository.
 
-**Use:** Teams that write, review, and revise papers
+**Use:** A non-commercial suite for writing and review
 
 **Type:** Multi-skill suite
 
@@ -970,9 +966,9 @@ A suite that spans research, drafting, peer review, response letters, and the fi
 
 ### [nature-skills](https://github.com/Yuan1z0825/nature-skills)
 
-A suite for paper reading, Nature-style writing and polishing, citation, review, response letters, and figures. The repository license is Apache-2.0. Each child skill was not opened again for this listing.
+The repository introduction covers reading, writing, polishing, figures, citation, review, and response letters. Its badge says about twenty-four skills and highlights polishing and scientific figures. Those skills were not opened one by one, so this note repeats the repository introduction and does not treat each skill as checked. The repository license is Apache-2.0. Client-specific install steps are in the upstream repository. The skill count on the home-page badge is not a count this page verified skill by skill.
 
-**Use:** Reading, polishing, review, and response in one suite
+**Use:** A suite whose child skills were not each rechecked
 
 **Type:** Multi-skill suite
 
@@ -984,9 +980,9 @@ A suite for paper reading, Nature-style writing and polishing, citation, review,
 
 ### [academic-researcher](https://github.com/SiluPanda/academic-researcher)
 
-A suite for academic writing, citation, systematic review, source checks, PRISMA, LaTeX, and quality checks.
+The repository entry is one skill file covering conference or journal papers, literature reviews, and theses, using IMRaD, IEEE citations first and APA second, with LaTeX output. The file forbids citing a paper whose title, authors, venue, and DOI were not checked, and it requires preprints to be distinguished from peer-reviewed work. This page saw that one file and does not split it into separately executed skills. The repository SPDX is MIT. The skill file makes a source log and BibTeX the basis for citations and forbids sources that were not located.
 
-**Use:** Writing, review methods, and LaTeX in one suite
+**Use:** Papers, reviews, and theses from one skill file
 
 **Type:** Multi-skill suite
 
@@ -998,9 +994,9 @@ A suite for academic writing, citation, systematic review, source checks, PRISMA
 
 ### [academic-writer-skills](https://github.com/muhammad1438/academic-writer-skills)
 
-A suite of 27 writing skills, including abstracts, academic language, argument, citation format, and grammar. The candidate sheet left the license unverified; the GitHub SPDX on 2026-12-17 is MIT at repository level.
+The repository README lists twenty-seven writing skills, including abstracts, academic language, argument, citation format, grammar, literature review, and AI-use disclosure, and it names Claude Code, Gemini CLI, and Cursor. That count is the repository's own list; the skills were not opened one by one. The SPDX license is MIT at repository level. Use it as a map of English writing tasks, not as evidence that each skill was tested. The table names roles such as abstracts, argument, citation format, and grammar. This page checked that list, not each file.
 
-**Use:** English academic writing and language skills
+**Use:** A 27-skill writing suite listed by its README
 
 **Type:** Multi-skill suite
 
@@ -1012,9 +1008,9 @@ A suite of 27 writing skills, including abstracts, academic language, argument, 
 
 ### [thesis-skills](https://github.com/xiaou61/thesis-skills)
 
-A suite for Chinese thesis work: planning, chapters, figures, and related writing help. No license file was detected on 2026-12-17.
+Targets an undergraduate system-design thesis that already has a program, database, or API evidence. The skill file starts from the school template and the project facts, then drafts chapters, Visio figures, and three-line tables, and a script checks the final DOCX for length and structure. It is not for free writing without those materials. No license file was detected. Length and format follow that year's school template. Completion depends on the script check of the current DOCX, not on an earlier draft.
 
-**Use:** Undergraduate and master's theses in Chinese
+**Use:** Undergraduate system-design theses with project evidence
 
 **Type:** Multi-skill suite
 
@@ -1026,9 +1022,9 @@ A suite for Chinese thesis work: planning, chapters, figures, and related writin
 
 ### [academic-paper-skill / PaperCraft](https://github.com/kioiskio/academic-paper-skill)
 
-A suite for SCI papers and Chinese theses, covering proposals, reviews, IMRaD, citation integrity, and academic-integrity limits. The candidate note says the install pointer should be checked against the repository that is actually maintained.
+The skill file lists seven modules: question framing, systematic search, methods, IMRaD writing, APA 7, IEEE and GB/T 7714, cover letters, point-by-point revision, dissertation structure, and defense slides. It names both English SCI papers and Chinese theses, and it sets an integrity stop against fabricated citations or data. This note follows that overview and does not claim each module was run. The repository SPDX is MIT. The file says modules load only when needed, and it names clients such as Cursor, Claude Code, and Codex. It stops when evidence is missing rather than inventing it.
 
-**Use:** Early-stage research writing and theses
+**Use:** A multi-module paper workflow described in one skill file
 
 **Type:** Multi-skill suite
 
@@ -1040,9 +1036,9 @@ A suite for SCI papers and Chinese theses, covering proposals, reviews, IMRaD, c
 
 ### [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)
 
-A suite that describes itself as more than 280 research skills, including hypotheses, literature reviews, experiments, data analysis, citation, and peer review. That count was not audited here.
+The repository describes itself as more than 280 skills, from questions, literature, hypotheses, experiments, and analysis through writing, citation checks, and peer review, and it names AI, biology, chemistry, medicine, and physics. That number is the introduction's count. It was not audited item by item and is not evidence of quality. The LICENSE file begins with MIT, while GitHub SPDX on the same day is NOASSERTION. Third-party subdirectories follow their own notices. The repository shows an install command. This page did not run it or sample individual skill entries.
 
-**Use:** Broad research-agent skill collections
+**Use:** A self-described suite of 280-plus skills, not audited here
 
 **Type:** Multi-skill suite
 
@@ -1054,9 +1050,9 @@ A suite that describes itself as more than 280 research skills, including hypoth
 
 ### [open-scholar-skill](https://github.com/joshzyj/open-scholar-skill)
 
-A suite for literature review, systematic search, and qualitative coding, including citation expansion and a codebook. Some steps need credentials, hooks, or local setup.
+The repository introduction aims at social-science journal writing, from literature synthesis and the research question to a submittable manuscript, including qualitative coding and a data-safety hook. The README says academic, educational, and non-commercial research use is allowed, and that commercial use needs separate permission; GitHub SPDX is NOASSERTION. Some commands need an init hook or credentials. The individual skills were not run for this page. The home page asks users to cite a named paper. The home page also asks users to disclose which research steps involved the tool.
 
-**Use:** Systematic reviews and qualitative analysis
+**Use:** A social-science suite with a non-commercial use notice
 
 **Type:** Multi-skill suite
 
@@ -1064,13 +1060,13 @@ A suite for literature review, systematic search, and qualitative coding, includ
 
 **Repository:** [joshzyj/open-scholar-skill](https://github.com/joshzyj/open-scholar-skill)
 
-**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17, so the license could not be identified.
+**License:** Not confirmed. GitHub SPDX was NOASSERTION on 2026-12-17. The README allows academic and non-commercial research and says commercial use needs separate permission.
 
 ### [Research Paper Writing Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills)
 
-A collection of skills for writing research papers. The candidate summary does not name the individual skills, so this entry does not add any.
+The repository currently offers one writing package, organized from Peng Sida's public research notes into reusable steps. It covers drafting or rewriting the abstract, introduction, method, experiments, and conclusion, plus paragraph logic, claim-evidence alignment, and a pre-submission self-review. It is not a set of separately audited skills. The repository SPDX is MIT. Read the credited source notes as well. Section guides live in the repository's references directory. This page did not copy those notes.
 
-**Use:** Authors of English research papers
+**Use:** Paper-section writing adapted from public notes
 
 **Type:** Multi-skill suite
 
@@ -1082,9 +1078,9 @@ A collection of skills for writing research papers. The candidate summary does n
 
 ### [claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer)
 
-A workflow suite for scientific-paper writing and academic expression. It is a different repository from K-Dense scientific-agent-skills. Whether the two are maintained separately was not rechecked.
+This is a different repository from scientific-agent-skills. The home page presents it as a research and writing tool that can generate papers, reports, posters, grant proposals, and literature reviews, and it mentions real-time literature search. Those capabilities are the repository's description; search quality and finished documents were not checked item by item. The PyPI package is scientific-writer. The README marks the license as MIT. It does not include the five K-Dense skills listed separately above. Literature search and document quality are claims in the repository introduction. This page did not verify them separately.
 
-**Use:** Authors of scientific papers
+**Use:** A separate K-Dense writing package
 
 **Type:** Multi-skill suite
 
@@ -1096,9 +1092,9 @@ A workflow suite for scientific-paper writing and academic expression. It is a d
 
 ### [awesome-academic-research-skills 动态排名](https://github.com/kael-odin/awesome-academic-research-skills)
 
-A ranking of research skills that is refreshed from GitHub activity. Stars are a way to discover projects, not evidence of quality.
+This is a daily discovery ranking, not a skill that performs research. The repository says it filters GitHub projects with both a skill signal and an academic signal, ranks them by recent star changes, and publishes a web page, JSON, and CSV. Badges show that day's repository count and a minimum star count; those numbers are for discovery. Stars are not evidence of quality or scholarly reliability. MIT covers the index only, not the ranked projects.
 
-**Use:** Watching newly active research-skill repositories
+**Use:** Watching newly active repositories, not judging quality
 
 **Type:** Resource index
 
@@ -1110,9 +1106,9 @@ A ranking of research skills that is refreshed from GitHub activity. Stars are a
 
 ### [awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills)
 
-A separate awesome-academic-skills index. It is not the same repository as cosen1024/awesome-academic-skills. CC0-1.0 applies to this index only.
+This is another bilingual index arranged by the research lifecycle. It is not the same repository as cosen1024/awesome-academic-skills. The home-page badges state a skill count and a category count, and entries note a license and whether network access or hooks are required. CC0-1.0 covers this index only. The badge counts are that repository's labels; this page did not recheck every entry. Use it to browse by stage. The index itself is not a research skill.
 
-**Use:** Browsing another public index of academic skills
+**Use:** Browsing a second academic-skills index
 
 **Type:** Resource index
 
@@ -1127,13 +1123,13 @@ A separate awesome-academic-skills index. It is not the same repository as cosen
 
 ## How to Choose a Skill
 
-- Literature search: prefer a project that names a scholarly database, a search API, or a concrete source.
-- Literature review: look for evidence extraction, source tracking, and comparison across studies, not only a generated abstract.
-- Data analysis: check the input format, the real dependencies, and the statistical method.
+- Literature search: prefer a project that names a database, a search API, or a concrete source, and check whether login or a key is required.
+- Literature review: look for source tracking and comparison across studies, not only a generated abstract.
+- Data analysis: confirm the input format, the real dependencies, and the statistical or experimental method.
 - Academic writing: see whether the skill is built for a paper structure, a discipline, or a target journal.
-- Formatting: confirm support for the journal or university template you actually need. Current official rules win.
+- Formatting: confirm support for the journal or university template you need. Current official rules win over an example in the skill.
 
-Quality and maintenance differ. Read the upstream documentation before you install anything.
+Quality and maintenance differ. Read the upstream documentation before installing anything.
 
 <a id="contribution"></a>
 
@@ -1157,7 +1153,6 @@ See [CONTRIBUTING.en-US.md](CONTRIBUTING.en-US.md).
 
 Third-party work listed here remains with its authors and repositories. Function, license, limits, and maintenance follow the upstream project. ScholarKit does not represent those teams.
 
-A missing license is not permission to copy, modify, or redistribute. SPDX labels in the entries come from the GitHub API on 2026-12-17 and describe the repository license detected that day. `Imbad0202/academic-research-skills` is CC BY-NC 4.0 and is linked only. This repository has not chosen a root license. See [LICENSING.md](LICENSING.md).
+A missing license is not permission to copy, modify, or redistribute. SPDX labels come from the GitHub API on 2026-12-17 and describe the repository license detected that day. Where a skill front matter conflicts with the repository license, the entry states the conflict. `Imbad0202/academic-research-skills` is CC BY-NC 4.0 and is linked only. This repository has not chosen a root license. See [LICENSING.md](LICENSING.md).
 
-The local notes in `skills/` and the writing prompts in `prompts/` are not the third-party projects above, and those upstream repositories were not copied into this one.
-
+The local notes in `skills/` and the writing prompts in `prompts/` are not the third-party projects above.
