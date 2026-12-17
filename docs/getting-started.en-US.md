@@ -14,7 +14,7 @@ It does **not** auto-write your thesis, guarantee publication, or replace your s
 
 ## Find a prompt
 
-1. Open the [prompt library section](../README.en-US.md#reusable-prompt-library) or [prompts/CATALOG.md](../prompts/CATALOG.md).  
+1. Open [prompts/CATALOG.md](../prompts/CATALOG.md). The README is the directory of third-party research skills.  
 2. Original handbooks remain under the numbered `prompts/` folders as `zh-CN.md` and `en-US.md`.  
 3. The imported 64 and 41 prompts are in `prompts/library/`.
 
@@ -90,4 +90,4 @@ Open an Issue or contribute via [CONTRIBUTING.en-US.md](../CONTRIBUTING.en-US.md
 
 - [Prompt Guidelines](prompt-guidelines.en-US.md)  
 - [Academic Integrity](academic-integrity.md)  
-- Back to the [English README](../README.en-US.md)  
+- Back to the [English README](../README.en-US.md). Writing prompts are listed in [prompts/CATALOG.md](../prompts/CATALOG.md).  
