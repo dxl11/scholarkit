@@ -20,6 +20,12 @@
   <a href="LICENSING.md">根许可证尚未选择</a>
 </p>
 
+> ### 还想探索更多 AI 工具？
+>
+> 科研与学术写作只是 AI 应用生态的一部分。我们也在持续关注更广泛的 AI 工具与应用。
+>
+> **[前往 AILWB，发现更多 AI 可能性 →](https://ailwb.com)**
+
 <p align="center">
   <a href="#about"><strong>关于</strong></a>
   &nbsp;·&nbsp;
@@ -45,8 +51,6 @@ ScholarKit 收集、整理并展示 GitHub 上与科研和学术写作有关的 
 本仓库按科研任务分类，给出用途说明和原始链接。功能、安装方式、依赖和许可证以原仓库为准。ScholarKit 不运行这些项目，也不代表原作者或原团队。
 
 当前展示 70 项：69 条原始候选记录，另加 1 条补充索引。索引和多技能套件不是可以单独执行某项科研任务的技能。审核字段见 [references/skill-sources/catalog.md](references/skill-sources/catalog.md)。
-
-持续整理和探索 AI 工具生态，相关资源与实践也可参阅 [AILWB](https://ailwb.com)。
 
 <a id="categories"></a>
 
