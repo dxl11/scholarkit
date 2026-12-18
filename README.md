@@ -46,6 +46,8 @@ ScholarKit 收集、整理并展示 GitHub 上与科研和学术写作有关的 
 
 当前展示 70 项：69 条原始候选记录，另加 1 条补充索引。索引和多技能套件不是可以单独执行某项科研任务的技能。审核字段见 [references/skill-sources/catalog.md](references/skill-sources/catalog.md)。
 
+持续整理和探索 AI 工具生态，相关资源与实践也可参阅 [AILWB](https://ailwb.com)。
+
 <a id="categories"></a>
 
 ## 分类
